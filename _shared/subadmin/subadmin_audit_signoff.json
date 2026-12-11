@@ -1,0 +1,490 @@
+{
+  "aligned_plates": [],
+  "approved_at": "2026-12-03T21:36:09.840Z",
+  "auditor_conv_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_zoom_crops.png",
+      "notes": "PASS: Inspecting blind_blend, zoom_crops, and calib_achaemenid_satrapies_500bc: Satrapy of Skudra aligns crisply along Histria/Odessos/Byzantion Black Sea coast and Danube/Istros frontier with zero text holes or decimation (hr_scale=5).",
+      "plate_id": "achaemenid_satrapies_500bc"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_zoom_crops.png",
+      "notes": "PASS: Inspected overlay_roman_republic_shepherd_200_100bc (Med=1.00px, WorstTile=2.0px) plus blind_blend and zoom_crops: 10 Republican provinces (Italy, Cisalpine Gaul, Narbonensis, Corsica, Sardinia, Sicily, Dalmatia, Macedonia, Achaia, Crete) align cleanly with zero text holes.",
+      "plate_id": "roman_republic_shepherd_200_100bc"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector hispania_republic_197bc: Hispania Citerior (incl. Balearics) and Hispania Ulterior follow NE 10m Mediterranean coast crisply with zero text holes (hr_scale=7).",
+      "plate_id": "hispania_republic_197bc"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for ostrogothic_italy_508: Italia Annonaria, Italia Suburbicaria, Illyricum, and Sicilia follow Alpine/Dalmatian islands and Ravenna/Ancona coasts crisply with zero hillshade holes.",
+      "plate_id": "ostrogothic_italy_508"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector visigothic_586_711: all 9 units (Gallaecia, Astura, Cantabria, Carthaginensis, Tarraconensis, Lusitania, Baetica, Septimania, Balearics) match NE 10m coasts with zero star/text holes.",
+      "plate_id": "visigothic_586_711"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for merovingian_gaul_628: 11 Teilreiche (Austrasia, Neustria, Burgundy, Aquitaine, Vasconia, Provence, Alamannia, Brittany, Frisia, Septimania) align along Atlantic/Mediterranean coasts with zero text holes.",
+      "plate_id": "merovingian_gaul_628"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector france_1000: all 10 feudal fiefs (Flanders, Normandy, Champagne, France, Brittany, Burgundy, Aquitaine, Gascony, Toulouse, Barcelona) align cleanly along NE coasts with zero holes.",
+      "plate_id": "france_1000"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_zoom_crops.png",
+      "notes": "PASS: Inspected overlay_ottoman_1566 (Med=1.00px, IoU=95.7%), blind_blend, and zoom_crops: Ottoman Rumelia core, Eastern Hungary/Transylvania, Moldavia, Wallachia, and Crimea follow Danube/Carpathians/Black Sea crisply with zero text holes.",
+      "plate_id": "ottoman_1566"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_zoom_crops.png",
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector rumelia_1530_sanjaks: 21 Balkan sanjaks (Bosna, Izvornik, Semendire, Sofya, Uskub, Ohri, Yanya, Tirhala, Nigbolu, Edirne, etc.) match NE coasts cleanly with zero text holes.",
+      "plate_id": "rumelia_1530_sanjaks"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_zoom_crops.png",
+      "notes": "Harbinger v3.2 dotted closure resolved all hypsometric hillshade holes across Pindus Mts (Nicopolis), Olympus/Berroia (Thessalonica), Thessaly/Boeotia (Hellas), Arcadia (Peloponnesus), Strymon, Macedonia, Thrace, and western Anatolia; all 16 units distinct with exc=0 dec=0 wob=0.",
+      "plate_id": "byzantine_greece_900"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/byzantine_themes_1025/qa/byzantine_themes_1025_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/byzantine_themes_1025/qa/byzantine_themes_1025_zoom_crops.png",
+      "notes": "Iter 3 svg_vector remediated cleanly: stripped Autonomous Principality halo ribbons so Croatia (20) fills up to its northern frontier, Theme of Sirmion (1) is isolated to Syrmia/Belgrade, Principality of Bosnia (21) is cleanly split from Principality of Serbia (22) along the Drina, Thessalonike (7) bounds Berroia north of Hellas (10), Thrace (4) stops at the Bosphorus, and all 24 historical units pass with exc=0 dec=0 wob=0.",
+      "plate_id": "byzantine_themes_1025"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_zoom_crops.png",
+      "notes": "PASS: Inspected iter_1_numbered_overview (50 segments), unit_merge_map (23 units), blind_blend, and zoom_crops for france_1154: all 18 canonical feudal fiefdoms (Flanders, Champagne, Burgundy, Blois, Maine, Anjou, Touraine, Poitou, La Marche, Limoges, Auvergne, Perigord, Aquitaine, Gascony, Toulouse, Normandy, Brittany, Royal Domain) plus Vermandois, Reims, Beauvais, Nevers/Bourbon, and Berry are preserved separately with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "france_1154"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_zoom_crops.png",
+      "notes": "PASS: Inspected iter_1_numbered_overview (57 segments), unit_merge_map (30 units), blind_blend, and zoom_crops for hre_11c: all dashed/hatched Saxon Marches (Billung, Northern, Lausitz, Merseburg, Meissen, Zeitz), southeastern marches (Eastern, Carinthian, Carniola, Istria, Verona), March of Schleswig, stem duchies, Burgundy, Lombardy, and Italian territories are cleanly split with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "hre_11c"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_zoom_crops.png",
+      "notes": "PASS: Inspected iter_7_numbered_overview (K=215), unit_merge_map (16 units), blind_blend, and zoom_crops for cordoba_caliphate_1000: all 7 dotted internal marches/districts (al-Tagr al-A'la, al-Tagr al-Awsat, al-Tagr al-Adna, al-Garb, al-Mawsat, al-Xarq, al-Andalus) plus Tanja, Mayurqa, Emirate of Nekor, Leon, Castile, Navarre, Ribagorza, Barcelona, and France are cleanly separated along dotted borders with Zenata Tribes left unassigned and zero text holes or sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "cordoba_caliphate_1000"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_zoom_crops.png",
+      "notes": "PASS: Inspected iter_13_numbered_overview (K=625), unit_merge_map (28 units), blind_blend, and zoom_crops for cordoba_coras_900: all 26 uppercase coras/marches (Harkal-Suli, Az-Zeitum, El-Bortat, Arth, La Shala, Marmaria, Amur, Bathr, Kunka, Ax-Xerrat, El-Belat, Xenxir, Belatha, Al-Fagar, Al-Xaraf, Al-Belalta, Al-Ulga, Al-Buxarrat, Tudmir, Kambania, Oxuna, Xeduna, Heira, Rayya, Ilbira, Bedjala) plus Mayurqa and Reino de Leon are cleanly separated along dotted borders with zero text holes or sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "cordoba_coras_900"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_zoom_crops.png",
+      "notes": "PASS: Inspected iter_7_numbered_overview (K=610), unit_merge_map (16 units), blind_blend, and zoom_crops for carolingian_verdun_843: Alamannie-Baviere eastern red-dashed curve is cleanly closed in Zoom 2, Septimanie (510), Marche d'Espagne (508,509), Gascogne (499), and Navarre (503) reach coasts cleanly, and all 15 red-dashed duchies/regna plus Bretagne are separated with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "carolingian_verdun_843"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_blind_blend.png",
+      "notes": "Inspected iter_7 + blind_blend + zoom_crops: 16 units (15 red-dashed duchies/regna + Bretagne), Alamannie-Baviere curve closed, sov_collapse=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_blind_blend.png",
+      "notes": "Inspected iter_13 + blind_blend + zoom_crops: 28 units (all 26 coras/marches + Mayurqa + Leon) traced along dotted lines, sov_collapse=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_blind_blend.png",
+      "notes": "Inspected iter_7 + blind_blend + zoom_crops: 16 units (all 7 dotted Caliphate marches + Tanja, Mayurqa, Nekor, Christian states), sov_collapse=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_blind_blend.png",
+      "notes": "Inspected iter_1 + blind_blend + zoom_crops: 30 units including all 6 Saxon Marches and SE/Verona/Schleswig marches split cleanly, sov_collapse=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_blind_blend.png",
+      "notes": "Inspected iter_1 + blind_blend + zoom_crops: 23 individual feudal fiefdoms including Royal Domain, Champagne, Vermandois, Reims, Berry, Nevers, sov_collapse=0."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "qa_magnetic_800.png",
+      "notes": "Inspected rebuilt 800 AD (90 units): all 15 red-dashed Carolingian duchies/regna plus Bretagne, Cordoba coras, and Byzantine themes appear cleanly without sovereign collapse."
+    },
+    {
+      "file": "qa_magnetic_900.png",
+      "notes": "Inspected rebuilt 900 AD (108 units): all 26 Cordoba Emirate coras/marches, Mayurqa, Reino de Leon, and Byzantine themes align cleanly along NE coasts."
+    },
+    {
+      "file": "qa_magnetic_1000.png",
+      "notes": "Inspected rebuilt 1000 AD (241 units): Cordoba 7 marches, northern Iberian counties, France 1000, HRE stem duchies with all Saxon/SE marches, Norway/Sweden, and Byzantine themes."
+    },
+    {
+      "file": "qa_magnetic_1100.png",
+      "notes": "Inspected rebuilt 1100 AD (261 units, enum=32, pop=2,237,000): Domesday shires, HRE duchies/marches, France, and Iberia composite cleanly without blanks."
+    },
+    {
+      "file": "qa_magnetic_1200.png",
+      "notes": "Inspected rebuilt 1200 AD (588 units): all 23 French feudal fiefdoms (france_1154) and DARMC medieval dioceses/kingdoms composite cleanly with zero holes."
+    },
+    {
+      "file": "qa_magnetic_1300.png",
+      "notes": "Inspected rebuilt 1300 AD (677 units): DARMC dioceses, kingdoms, Kalmar/Nordic units, Iberia, Italy, and Balkans composite cleanly with zero exclaves."
+    },
+    {
+      "file": "qa_magnetic_1720.png",
+      "notes": "Inspected rebuilt 1720 AD (692 units, enum=679, pop=99,327,062): clean POLARIS boundary seam with zero overlap and crisp provincial boundaries."
+    },
+    {
+      "file": "qa_magnetic_1730.png",
+      "notes": "Inspected rebuilt 1730 AD (693 units, enum=680, pop=101,502,397): verified clean separation from POLARIS Russian/Polish provinces with zero overlap."
+    },
+    {
+      "file": "qa_magnetic_1740.png",
+      "notes": "Inspected rebuilt 1740 AD (693 units, enum=680, pop=104,761,902): crisp generalites, Swiss cantons, German/Italian territories, and zero POLARIS overlap."
+    },
+    {
+      "file": "qa_magnetic_1940.png",
+      "notes": "Inspected rebuilt 1940 AD (2030 units, enum=2030, pop=373,152,981): clipped cleanly against POLARIS 1940 Karelo-Finnish SSR, Belostok, and Western Ukraine."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T01:48:32.265Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspecting blind_blend, zoom_crops, and calib_achaemenid_satrapies_500bc: Satrapy of Skudra aligns crisply along Histria/Odessos/Byzantion Black Sea coast and Danube/Istros frontier with zero text holes or decimation (hr_scale=5).",
+      "plate_id": "achaemenid_satrapies_500bc",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:01.409Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected overlay_roman_republic_shepherd_200_100bc (Med=1.00px, WorstTile=2.0px) plus blind_blend and zoom_crops: 10 Republican provinces (Italy, Cisalpine Gaul, Narbonensis, Corsica, Sardinia, Sicily, Dalmatia, Macedonia, Achaia, Crete) align cleanly with zero text holes.",
+      "plate_id": "roman_republic_shepherd_200_100bc",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:01.482Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector hispania_republic_197bc: Hispania Citerior (incl. Balearics) and Hispania Ulterior follow NE 10m Mediterranean coast crisply with zero text holes (hr_scale=7).",
+      "plate_id": "hispania_republic_197bc",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:01.552Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for ostrogothic_italy_508: Italia Annonaria, Italia Suburbicaria, Illyricum, and Sicilia follow Alpine/Dalmatian islands and Ravenna/Ancona coasts crisply with zero hillshade holes.",
+      "plate_id": "ostrogothic_italy_508",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:01.622Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector visigothic_586_711: all 9 units (Gallaecia, Astura, Cantabria, Carthaginensis, Tarraconensis, Lusitania, Baetica, Septimania, Balearics) match NE 10m coasts with zero star/text holes.",
+      "plate_id": "visigothic_586_711",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:23.336Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for merovingian_gaul_628: 11 Teilreiche (Austrasia, Neustria, Burgundy, Aquitaine, Vasconia, Provence, Alamannia, Brittany, Frisia, Septimania) align along Atlantic/Mediterranean coasts with zero text holes.",
+      "plate_id": "merovingian_gaul_628",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:42.743Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector france_1000: all 10 feudal fiefs (Flanders, Normandy, Champagne, France, Brittany, Burgundy, Aquitaine, Gascony, Toulouse, Barcelona) align cleanly along NE coasts with zero holes.",
+      "plate_id": "france_1000",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:42.878Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected overlay_ottoman_1566 (Med=1.00px, IoU=95.7%), blind_blend, and zoom_crops: Ottoman Rumelia core, Eastern Hungary/Transylvania, Moldavia, Wallachia, and Crimea follow Danube/Carpathians/Black Sea crisply with zero text holes.",
+      "plate_id": "ottoman_1566",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T01:49:42.946Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected calib, blind_blend, and zoom_crops for svg_vector rumelia_1530_sanjaks: 21 Balkan sanjaks (Bosna, Izvornik, Semendire, Sofya, Uskub, Ohri, Yanya, Tirhala, Nigbolu, Edirne, etc.) match NE coasts cleanly with zero text holes.",
+      "plate_id": "rumelia_1530_sanjaks",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T09:40:26.458Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_blind_blend.png",
+      "iterations": 2,
+      "notes": "Harbinger v3.2 dotted closure resolved all hypsometric hillshade holes across Pindus Mts (Nicopolis), Olympus/Berroia (Thessalonica), Thessaly/Boeotia (Hellas), Arcadia (Peloponnesus), Strymon, Macedonia, Thrace, and western Anatolia; all 16 units distinct with exc=0 dec=0 wob=0.",
+      "plate_id": "byzantine_greece_900",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T09:57:34.296Z",
+      "auditor_id": "6de64cd9-8ed0-40a3-ac46-b888576178f1",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/byzantine_themes_1025/qa/byzantine_themes_1025_blind_blend.png",
+      "iterations": 3,
+      "notes": "Iter 3 svg_vector remediated cleanly: stripped Autonomous Principality halo ribbons so Croatia (20) fills up to its northern frontier, Theme of Sirmion (1) is isolated to Syrmia/Belgrade, Principality of Bosnia (21) is cleanly split from Principality of Serbia (22) along the Drina, Thessalonike (7) bounds Berroia north of Hellas (10), Thrace (4) stops at the Bosphorus, and all 24 historical units pass with exc=0 dec=0 wob=0.",
+      "plate_id": "byzantine_themes_1025",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/byzantine_themes_1025/qa/byzantine_themes_1025_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T20:35:55.265Z",
+      "auditor_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected iter_1_numbered_overview (50 segments), unit_merge_map (23 units), blind_blend, and zoom_crops for france_1154: all 18 canonical feudal fiefdoms (Flanders, Champagne, Burgundy, Blois, Maine, Anjou, Touraine, Poitou, La Marche, Limoges, Auvergne, Perigord, Aquitaine, Gascony, Toulouse, Normandy, Brittany, Royal Domain) plus Vermandois, Reims, Beauvais, Nevers/Bourbon, and Berry are preserved separately with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "france_1154",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/france_1154/iter_1_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T20:35:55.397Z",
+      "auditor_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected iter_1_numbered_overview (57 segments), unit_merge_map (30 units), blind_blend, and zoom_crops for hre_11c: all dashed/hatched Saxon Marches (Billung, Northern, Lausitz, Merseburg, Meissen, Zeitz), southeastern marches (Eastern, Carinthian, Carniola, Istria, Verona), March of Schleswig, stem duchies, Burgundy, Lombardy, and Italian territories are cleanly split with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "hre_11c",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/hre_11c/iter_1_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:03:35.410Z",
+      "auditor_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_blind_blend.png",
+      "iterations": 7,
+      "notes": "PASS: Inspected iter_7_numbered_overview (K=215), unit_merge_map (16 units), blind_blend, and zoom_crops for cordoba_caliphate_1000: all 7 dotted internal marches/districts (al-Tagr al-A'la, al-Tagr al-Awsat, al-Tagr al-Adna, al-Garb, al-Mawsat, al-Xarq, al-Andalus) plus Tanja, Mayurqa, Emirate of Nekor, Leon, Castile, Navarre, Ribagorza, Barcelona, and France are cleanly separated along dotted borders with Zenata Tribes left unassigned and zero text holes or sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "cordoba_caliphate_1000",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/iter_7_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:13:55.374Z",
+      "auditor_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_blind_blend.png",
+      "iterations": 13,
+      "notes": "PASS: Inspected iter_13_numbered_overview (K=625), unit_merge_map (28 units), blind_blend, and zoom_crops for cordoba_coras_900: all 26 uppercase coras/marches (Harkal-Suli, Az-Zeitum, El-Bortat, Arth, La Shala, Marmaria, Amur, Bathr, Kunka, Ax-Xerrat, El-Belat, Xenxir, Belatha, Al-Fagar, Al-Xaraf, Al-Belalta, Al-Ulga, Al-Buxarrat, Tudmir, Kambania, Oxuna, Xeduna, Heira, Rayya, Ilbira, Bedjala) plus Mayurqa and Reino de Leon are cleanly separated along dotted borders with zero text holes or sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "cordoba_coras_900",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_coras_900/iter_13_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:22:23.139Z",
+      "auditor_id": "d35f2a8b-4a44-4cd6-8642-af759dc259cc",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_blind_blend.png",
+      "iterations": 7,
+      "notes": "PASS: Inspected iter_7_numbered_overview (K=610), unit_merge_map (16 units), blind_blend, and zoom_crops for carolingian_verdun_843: Alamannie-Baviere eastern red-dashed curve is cleanly closed in Zoom 2, Septimanie (510), Marche d'Espagne (508,509), Gascogne (499), and Navarre (503) reach coasts cleanly, and all 15 red-dashed duchies/regna plus Bretagne are separated with zero sovereign collapse (sovereign_collapse_count=0, exc=0, dec=0).",
+      "plate_id": "carolingian_verdun_843",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/carolingian_verdun_843/iter_7_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "",
+  "region": "MAGNETIC",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\carolingian_verdun_843_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        2244,
+        1710
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 15.685,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\carolingian_verdun_843_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\svg_extract\\carolingian_verdun_843\\iter_7_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/trace_qa_carolingian_verdun_843.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\svg_extract\\carolingian_verdun_843\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:24:46.615Z",
+      "year": 843,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\carolingian_verdun_843_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\cordoba_coras_900_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        2331,
+        1602
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.066,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\cordoba_coras_900_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_coras_900\\iter_13_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/trace_qa_cordoba_coras_900.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_coras_900\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:24:46.769Z",
+      "year": 900,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\cordoba_coras_900_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_caliphate_1000\\qa\\cordoba_caliphate_1000_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        2340,
+        1674
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 28.679,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_caliphate_1000\\qa\\cordoba_caliphate_1000_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_caliphate_1000\\iter_7_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/trace_qa_cordoba_caliphate_1000.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_caliphate_1000\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:24:46.922Z",
+      "year": 1000,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\harbinger\\cordoba_caliphate_1000\\qa\\cordoba_caliphate_1000_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\hre_11c_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        2064,
+        1524
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.602,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\hre_11c_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\svg_extract\\hre_11c\\iter_1_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/trace_qa_hre_11c.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:24:47.071Z",
+      "year": 1050,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\hre_11c_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\france_1154_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2266,
+        2057
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 31.109,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\france_1154_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\parsed\\svg_extract\\france_1154\\iter_1_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/trace_qa_france_1154.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:24:47.228Z",
+      "year": 1154,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MAGNETIC\\_shared\\subadmin_hgis\\qa\\france_1154_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "571d50d5-1e59-4b81-9949-ac0e1920d1aa",
+  "worker_role": "viscount_subadmin_worker"
+}

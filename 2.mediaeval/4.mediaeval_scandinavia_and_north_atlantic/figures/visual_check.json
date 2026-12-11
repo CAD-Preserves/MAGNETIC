@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "mediaeval_scandinavia_and_north_atlantic_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Mediaeval Scandinavia and North Atlantic Colonisation (800-1500) rendering all 7 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "mediaeval_scandinavia_and_north_atlantic_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 1500 sub-regional density chart for Mediaeval Scandinavia and North Atlantic Colonisation led by Kingdom of Denmark (16,2 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "mediaeval_scandinavia_and_north_atlantic_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Mediaeval Scandinavia and North Atlantic Colonisation (n=1.022 sites led by Stockholm) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "early_modern_nineteenth_century_southern_east_central_europe_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Early Modern and Nineteenth-Century Southern and East-Central Europe (1750-1914) rendering all 9 sub-regions with dedicated Macaronesia Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "early_modern_nineteenth_century_southern_east_central_europe_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 1910 sub-regional density chart for Early Modern and Nineteenth-Century Southern and East-Central Europe led by Southern Italy, Islands & Malta (133,4 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "early_modern_nineteenth_century_southern_east_central_europe_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Early Modern and Nineteenth-Century Southern and East-Central Europe (n=3.882 sites led by Milano (greater city)) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

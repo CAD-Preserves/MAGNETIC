@@ -1,0 +1,874 @@
+{
+  "region": "MAGNETIC",
+  "schema_version": "3.0_attested_subadmin",
+  "years": [
+    {
+      "year": -500,
+      "boundary_regime": -500,
+      "units": 152,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -400,
+      "boundary_regime": -400,
+      "units": 200,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -300,
+      "boundary_regime": -300,
+      "units": 126,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -200,
+      "boundary_regime": -200,
+      "units": 58,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -100,
+      "boundary_regime": -100,
+      "units": 25,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 0,
+      "boundary_regime": 0,
+      "units": 41,
+      "enumerated": 36,
+      "total_pop": 29110245
+    },
+    {
+      "year": 100,
+      "boundary_regime": 100,
+      "units": 41,
+      "enumerated": 37,
+      "total_pop": 35681033
+    },
+    {
+      "year": 200,
+      "boundary_regime": 200,
+      "units": 44,
+      "enumerated": 38,
+      "total_pop": 40926821
+    },
+    {
+      "year": 300,
+      "boundary_regime": 300,
+      "units": 70,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 400,
+      "boundary_regime": 400,
+      "units": 85,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 500,
+      "boundary_regime": 500,
+      "units": 68,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 600,
+      "boundary_regime": 600,
+      "units": 93,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 700,
+      "boundary_regime": 700,
+      "units": 92,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 800,
+      "boundary_regime": 800,
+      "units": 90,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 900,
+      "boundary_regime": 900,
+      "units": 108,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1000,
+      "boundary_regime": 1000,
+      "units": 241,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1100,
+      "boundary_regime": 1100,
+      "units": 261,
+      "enumerated": 32,
+      "total_pop": 2237000
+    },
+    {
+      "year": 1200,
+      "boundary_regime": 1200,
+      "units": 588,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1300,
+      "boundary_regime": 1300,
+      "units": 677,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1400,
+      "boundary_regime": 1400,
+      "units": 759,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1500,
+      "boundary_regime": 1500,
+      "units": 559,
+      "enumerated": 60,
+      "total_pop": 2507123
+    },
+    {
+      "year": 1600,
+      "boundary_regime": 1600,
+      "units": 551,
+      "enumerated": 60,
+      "total_pop": 3623510
+    },
+    {
+      "year": 1700,
+      "boundary_regime": 1700,
+      "units": 691,
+      "enumerated": 62,
+      "total_pop": 4674173
+    },
+    {
+      "year": 1710,
+      "boundary_regime": 1710,
+      "units": 696,
+      "enumerated": 62,
+      "total_pop": 4778382
+    },
+    {
+      "year": 1720,
+      "boundary_regime": 1720,
+      "units": 692,
+      "enumerated": 62,
+      "total_pop": 4886128
+    },
+    {
+      "year": 1730,
+      "boundary_regime": 1730,
+      "units": 693,
+      "enumerated": 62,
+      "total_pop": 4997524
+    },
+    {
+      "year": 1740,
+      "boundary_regime": 1730,
+      "units": 693,
+      "enumerated": 62,
+      "total_pop": 5112688
+    },
+    {
+      "year": 1750,
+      "boundary_regime": 1750,
+      "units": 693,
+      "enumerated": 62,
+      "total_pop": 5231743
+    },
+    {
+      "year": 1760,
+      "boundary_regime": 1750,
+      "units": 693,
+      "enumerated": 62,
+      "total_pop": 5379426
+    },
+    {
+      "year": 1770,
+      "boundary_regime": 1750,
+      "units": 693,
+      "enumerated": 62,
+      "total_pop": 5534031
+    },
+    {
+      "year": 1780,
+      "boundary_regime": 1780,
+      "units": 708,
+      "enumerated": 115,
+      "total_pop": 16582254
+    },
+    {
+      "year": 1790,
+      "boundary_regime": 1790,
+      "units": 708,
+      "enumerated": 211,
+      "total_pop": 46739261
+    },
+    {
+      "year": 1800,
+      "boundary_regime": 1800,
+      "units": 708,
+      "enumerated": 267,
+      "total_pop": 56735076
+    },
+    {
+      "year": 1810,
+      "boundary_regime": 1810,
+      "units": 689,
+      "enumerated": 266,
+      "total_pop": 60786196
+    },
+    {
+      "year": 1820,
+      "boundary_regime": 1820,
+      "units": 601,
+      "enumerated": 273,
+      "total_pop": 70894813
+    },
+    {
+      "year": 1830,
+      "boundary_regime": 1820,
+      "units": 601,
+      "enumerated": 273,
+      "total_pop": 76461266
+    },
+    {
+      "year": 1840,
+      "boundary_regime": 1840,
+      "units": 646,
+      "enumerated": 312,
+      "total_pop": 84498086
+    },
+    {
+      "year": 1850,
+      "boundary_regime": 1850,
+      "units": 650,
+      "enumerated": 367,
+      "total_pop": 112013628
+    },
+    {
+      "year": 1860,
+      "boundary_regime": 1860,
+      "units": 668,
+      "enumerated": 431,
+      "total_pop": 145198048
+    },
+    {
+      "year": 1870,
+      "boundary_regime": 1870,
+      "units": 847,
+      "enumerated": 477,
+      "total_pop": 179111299
+    },
+    {
+      "year": 1880,
+      "boundary_regime": 1880,
+      "units": 885,
+      "enumerated": 475,
+      "total_pop": 190500489
+    },
+    {
+      "year": 1890,
+      "boundary_regime": 1890,
+      "units": 882,
+      "enumerated": 475,
+      "total_pop": 198643887
+    },
+    {
+      "year": 1900,
+      "boundary_regime": 1900,
+      "units": 892,
+      "enumerated": 478,
+      "total_pop": 224223329
+    },
+    {
+      "year": 1910,
+      "boundary_regime": 1900,
+      "units": 892,
+      "enumerated": 478,
+      "total_pop": 232177418
+    },
+    {
+      "year": 1920,
+      "boundary_regime": 1920,
+      "units": 1910,
+      "enumerated": 1212,
+      "total_pop": 273356986
+    },
+    {
+      "year": 1930,
+      "boundary_regime": 1930,
+      "units": 2061,
+      "enumerated": 1382,
+      "total_pop": 301109706
+    },
+    {
+      "year": 1940,
+      "boundary_regime": 1940,
+      "units": 2030,
+      "enumerated": 1360,
+      "total_pop": 311782426
+    },
+    {
+      "year": 1950,
+      "boundary_regime": 1950,
+      "units": 1273,
+      "enumerated": 596,
+      "total_pop": 222959561
+    },
+    {
+      "year": 1951,
+      "boundary_regime": 1950,
+      "units": 1273,
+      "enumerated": 596,
+      "total_pop": 224203232
+    },
+    {
+      "year": 1952,
+      "boundary_regime": 1952,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 242461881
+    },
+    {
+      "year": 1953,
+      "boundary_regime": 1952,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 243293733
+    },
+    {
+      "year": 1954,
+      "boundary_regime": 1952,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 244142712
+    },
+    {
+      "year": 1955,
+      "boundary_regime": 1952,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 245379665
+    },
+    {
+      "year": 1956,
+      "boundary_regime": 1952,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 246615523
+    },
+    {
+      "year": 1957,
+      "boundary_regime": 1957,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 247865391
+    },
+    {
+      "year": 1958,
+      "boundary_regime": 1957,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 249139913
+    },
+    {
+      "year": 1959,
+      "boundary_regime": 1957,
+      "units": 1282,
+      "enumerated": 611,
+      "total_pop": 250437162
+    },
+    {
+      "year": 1960,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 256365051
+    },
+    {
+      "year": 1961,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 257644152
+    },
+    {
+      "year": 1962,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 258683298
+    },
+    {
+      "year": 1963,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 259777977
+    },
+    {
+      "year": 1964,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 260918040
+    },
+    {
+      "year": 1965,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 262106281
+    },
+    {
+      "year": 1966,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 263342007
+    },
+    {
+      "year": 1967,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 264631641
+    },
+    {
+      "year": 1968,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 265969788
+    },
+    {
+      "year": 1969,
+      "boundary_regime": 1960,
+      "units": 1317,
+      "enumerated": 463,
+      "total_pop": 267151807
+    },
+    {
+      "year": 1970,
+      "boundary_regime": 1970,
+      "units": 1223,
+      "enumerated": 465,
+      "total_pop": 273296255
+    },
+    {
+      "year": 1971,
+      "boundary_regime": 1970,
+      "units": 1223,
+      "enumerated": 465,
+      "total_pop": 274523913
+    },
+    {
+      "year": 1972,
+      "boundary_regime": 1972,
+      "units": 1222,
+      "enumerated": 464,
+      "total_pop": 275707675
+    },
+    {
+      "year": 1973,
+      "boundary_regime": 1972,
+      "units": 1222,
+      "enumerated": 464,
+      "total_pop": 276917244
+    },
+    {
+      "year": 1974,
+      "boundary_regime": 1974,
+      "units": 1203,
+      "enumerated": 428,
+      "total_pop": 233295265
+    },
+    {
+      "year": 1975,
+      "boundary_regime": 1975,
+      "units": 1233,
+      "enumerated": 428,
+      "total_pop": 234784392
+    },
+    {
+      "year": 1976,
+      "boundary_regime": 1975,
+      "units": 1233,
+      "enumerated": 428,
+      "total_pop": 236100609
+    },
+    {
+      "year": 1977,
+      "boundary_regime": 1975,
+      "units": 1233,
+      "enumerated": 428,
+      "total_pop": 237481027
+    },
+    {
+      "year": 1978,
+      "boundary_regime": 1975,
+      "units": 1233,
+      "enumerated": 428,
+      "total_pop": 238869249
+    },
+    {
+      "year": 1979,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 240296300
+    },
+    {
+      "year": 1980,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 241699951
+    },
+    {
+      "year": 1981,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 242681951
+    },
+    {
+      "year": 1982,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 243277679
+    },
+    {
+      "year": 1983,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 243949331
+    },
+    {
+      "year": 1984,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 244594189
+    },
+    {
+      "year": 1985,
+      "boundary_regime": 1979,
+      "units": 1229,
+      "enumerated": 429,
+      "total_pop": 245267483
+    },
+    {
+      "year": 1986,
+      "boundary_regime": 1986,
+      "units": 1216,
+      "enumerated": 348,
+      "total_pop": 252854274
+    },
+    {
+      "year": 1987,
+      "boundary_regime": 1986,
+      "units": 1216,
+      "enumerated": 348,
+      "total_pop": 253696029
+    },
+    {
+      "year": 1988,
+      "boundary_regime": 1986,
+      "units": 1216,
+      "enumerated": 348,
+      "total_pop": 254503632
+    },
+    {
+      "year": 1989,
+      "boundary_regime": 1986,
+      "units": 1216,
+      "enumerated": 348,
+      "total_pop": 255080440
+    },
+    {
+      "year": 1990,
+      "boundary_regime": 1990,
+      "units": 1280,
+      "enumerated": 410,
+      "total_pop": 278009686
+    },
+    {
+      "year": 1991,
+      "boundary_regime": 1991,
+      "units": 1353,
+      "enumerated": 450,
+      "total_pop": 203436711
+    },
+    {
+      "year": 1992,
+      "boundary_regime": 1992,
+      "units": 1353,
+      "enumerated": 403,
+      "total_pop": 202180962
+    },
+    {
+      "year": 1993,
+      "boundary_regime": 1993,
+      "units": 1364,
+      "enumerated": 447,
+      "total_pop": 219620250
+    },
+    {
+      "year": 1994,
+      "boundary_regime": 1993,
+      "units": 1364,
+      "enumerated": 447,
+      "total_pop": 220151149
+    },
+    {
+      "year": 1995,
+      "boundary_regime": 1993,
+      "units": 1364,
+      "enumerated": 448,
+      "total_pop": 220942070
+    },
+    {
+      "year": 1996,
+      "boundary_regime": 1996,
+      "units": 1443,
+      "enumerated": 526,
+      "total_pop": 250825614
+    },
+    {
+      "year": 1997,
+      "boundary_regime": 1996,
+      "units": 1443,
+      "enumerated": 526,
+      "total_pop": 250994987
+    },
+    {
+      "year": 1998,
+      "boundary_regime": 1996,
+      "units": 1443,
+      "enumerated": 948,
+      "total_pop": 346867603
+    },
+    {
+      "year": 1999,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1072,
+      "total_pop": 406176273
+    },
+    {
+      "year": 2000,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1132,
+      "total_pop": 437298291
+    },
+    {
+      "year": 2001,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1177,
+      "total_pop": 451565441
+    },
+    {
+      "year": 2002,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1179,
+      "total_pop": 452530423
+    },
+    {
+      "year": 2003,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1180,
+      "total_pop": 454870562
+    },
+    {
+      "year": 2004,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1180,
+      "total_pop": 457062630
+    },
+    {
+      "year": 2005,
+      "boundary_regime": 1999,
+      "units": 1467,
+      "enumerated": 1201,
+      "total_pop": 466634612
+    },
+    {
+      "year": 2006,
+      "boundary_regime": 2006,
+      "units": 1467,
+      "enumerated": 1201,
+      "total_pop": 468803573
+    },
+    {
+      "year": 2007,
+      "boundary_regime": 2006,
+      "units": 1467,
+      "enumerated": 1201,
+      "total_pop": 470968682
+    },
+    {
+      "year": 2008,
+      "boundary_regime": 2008,
+      "units": 1467,
+      "enumerated": 1223,
+      "total_pop": 482507033
+    },
+    {
+      "year": 2009,
+      "boundary_regime": 2008,
+      "units": 1467,
+      "enumerated": 1243,
+      "total_pop": 491133896
+    },
+    {
+      "year": 2010,
+      "boundary_regime": 2008,
+      "units": 1467,
+      "enumerated": 1282,
+      "total_pop": 502064606
+    },
+    {
+      "year": 2011,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1336,
+      "total_pop": 505940388
+    },
+    {
+      "year": 2012,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1372,
+      "total_pop": 523077075
+    },
+    {
+      "year": 2013,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1381,
+      "total_pop": 525905822
+    },
+    {
+      "year": 2014,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1381,
+      "total_pop": 526975551
+    },
+    {
+      "year": 2015,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 535443155
+    },
+    {
+      "year": 2016,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 537334518
+    },
+    {
+      "year": 2017,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 538641310
+    },
+    {
+      "year": 2018,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 539854544
+    },
+    {
+      "year": 2019,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 541069292
+    },
+    {
+      "year": 2020,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 542301925
+    },
+    {
+      "year": 2021,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 541318853
+    },
+    {
+      "year": 2022,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 542186729
+    },
+    {
+      "year": 2023,
+      "boundary_regime": 2011,
+      "units": 1505,
+      "enumerated": 1406,
+      "total_pop": 544871455
+    },
+    {
+      "year": 2024,
+      "boundary_regime": 2024,
+      "units": 1489,
+      "enumerated": 1398,
+      "total_pop": 551074054
+    },
+    {
+      "year": 2025,
+      "boundary_regime": 2024,
+      "units": 1489,
+      "enumerated": 1398,
+      "total_pop": 552448663
+    },
+    {
+      "year": 2026,
+      "boundary_regime": 2024,
+      "units": 1489,
+      "enumerated": 1398,
+      "total_pop": 554430292
+    }
+  ]
+}

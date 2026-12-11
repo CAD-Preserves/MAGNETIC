@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "east_central_balkans_baltic_after_1945_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for East-Central Europe, the Balkans and the Baltic States after 1945 (1945-2026) rendering all 17 sub-regions centred cleanly on the European domain, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "east_central_balkans_baltic_after_1945_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 2025 sub-regional density chart for East-Central Europe, the Balkans and the Baltic States after 1945 led by Czechia (138,9 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "east_central_balkans_baltic_after_1945_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for East-Central Europe. the Balkans and the Baltic States after 1945 (n=1.842 sites led by București) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

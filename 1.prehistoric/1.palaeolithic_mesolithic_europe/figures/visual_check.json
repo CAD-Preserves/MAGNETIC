@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "prehistoric_palaeolithic_mesolithic_europe_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Prehistoric Palaeolithic and Mesolithic Europe (10000BC-6000BC) rendering all 12 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "prehistoric_palaeolithic_mesolithic_europe_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and -6000 sub-regional density chart for Prehistoric Palaeolithic and Mesolithic Europe led by Rhine-Meuse & Low Countries (0,4 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "prehistoric_palaeolithic_mesolithic_europe_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Prehistoric Palaeolithic and Mesolithic Europe (n=1.438 sites led by Abri Freymond) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

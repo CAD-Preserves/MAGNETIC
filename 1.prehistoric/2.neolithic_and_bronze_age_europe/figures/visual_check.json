@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "neolithic_and_bronze_age_europe_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Neolithic and Bronze Age Europe (6000BC-1000BC) rendering all 12 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "neolithic_and_bronze_age_europe_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and -1000 sub-regional density chart for Neolithic and Bronze Age Europe led by Franco-Aquitaine & Paris Basin (6,0 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "neolithic_and_bronze_age_europe_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Neolithic and Bronze Age Europe (n=2.252 sites led by Acropolis of Malthi) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

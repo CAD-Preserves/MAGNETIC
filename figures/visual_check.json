@@ -1,0 +1,39 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "magnetic_areal_coverage_hero.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Six-panel Albers Equal-Area vector coverage map across 10000BC-2025 with clean Greenland inset in Panel F, zero overlapping titles or labels, crisp curved graticules and distinct regional fills."
+    },
+    {
+      "file": "magnetic_holocene_trajectories.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Holocene semi-log (40k lower bound capturing 67,88k in 10000BC cleanly inside axes) and 1500-2025 linear population growth charts with plain European semantic ticks and unobstructed legends."
+    },
+    {
+      "file": "magnetic_kriging_mosaic.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel Albers Equal-Area reprojected Stage C population density surfaces (1000BC, 1AD, 1500AD, 1880AD) showing moderated fluvial balance, zero pre-1945 Oder-Neisse cliff and clean top-titled European log colorbar."
+    },
+    {
+      "file": "magnetic_premodern_choropleths.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel Albers Equal-Area vector sub-regional density choropleth (3000BC, 1AD, 1000AD, 1400AD) with YlOrRd log scale and plain European decimal ticks (0,2 to 50 inhab./km²) completely inside canvas."
+    },
+    {
+      "file": "magnetic_modern_choropleths.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel Albers Equal-Area vector density choropleth (1700, 1880, 1930, 2020) clearly resolving industrial coalfield and metropolitan belts with crisp European log colorbar ticks (1 to 500 inhab./km²)."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

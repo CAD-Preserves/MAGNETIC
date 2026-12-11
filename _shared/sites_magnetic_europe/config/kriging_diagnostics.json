@@ -1,0 +1,800 @@
+{
+  "active_domestic_catchments": 3539,
+  "adm2_coverage_ratio": 0.9247,
+  "domestic_catchments": 3827,
+  "domestic_site_count_unique_sum": 189118,
+  "generated_at_gmt0": "2026-12-07T23:38:41.085Z",
+  "kriged_raster_stats": {
+    "01_palaeolithic_mesolithic": {
+      "active_cells": 63881,
+      "filename": "01_palaeolithic_mesolithic.png",
+      "max_value": 0.571793,
+      "mean_value": 0.087458,
+      "p50_value": 0.077867,
+      "p90_value": 0.150181,
+      "p99_value": 0.278947,
+      "valid_mask_cells": 122542
+    },
+    "02_neolithic_chalcolithic": {
+      "active_cells": 77479,
+      "filename": "02_neolithic_chalcolithic.png",
+      "max_value": 8.410765,
+      "mean_value": 0.179363,
+      "p50_value": 0.119827,
+      "p90_value": 0.346872,
+      "p99_value": 1.226941,
+      "valid_mask_cells": 122542
+    },
+    "03_bronze_age": {
+      "active_cells": 83362,
+      "filename": "03_bronze_age.png",
+      "max_value": 11.071176,
+      "mean_value": 0.206561,
+      "p50_value": 0.110261,
+      "p90_value": 0.459009,
+      "p99_value": 1.697741,
+      "valid_mask_cells": 122542
+    },
+    "04_iron_age_classical_greece": {
+      "active_cells": 85266,
+      "filename": "04_iron_age_classical_greece.png",
+      "max_value": 9.291418,
+      "mean_value": 0.195475,
+      "p50_value": 0.094943,
+      "p90_value": 0.45582,
+      "p99_value": 1.63624,
+      "valid_mask_cells": 122542
+    },
+    "05_roman_and_free_germania": {
+      "active_cells": 87375,
+      "filename": "05_roman_and_free_germania.png",
+      "max_value": 29.838808,
+      "mean_value": 0.504108,
+      "p50_value": 0.228891,
+      "p90_value": 1.203389,
+      "p99_value": 4.190652,
+      "valid_mask_cells": 122542
+    },
+    "06_late_antiquity_migration_early_mediaeval": {
+      "active_cells": 87467,
+      "filename": "06_late_antiquity_migration.png",
+      "max_value": 9.832579,
+      "mean_value": 0.19,
+      "p50_value": 0.096455,
+      "p90_value": 0.449873,
+      "p99_value": 1.400417,
+      "valid_mask_cells": 122542
+    },
+    "07_high_mediaeval_viking_al_andalus": {
+      "active_cells": 89724,
+      "filename": "07_high_mediaeval_viking_al_andalus.png",
+      "max_value": 14.587458,
+      "mean_value": 0.231327,
+      "p50_value": 0.108281,
+      "p90_value": 0.567275,
+      "p99_value": 1.782337,
+      "valid_mask_cells": 122542
+    },
+    "08_late_mediaeval_black_death_ottoman_advance": {
+      "active_cells": 89766,
+      "filename": "08_late_mediaeval_black_death_ottoman_advance.png",
+      "max_value": 1.788697,
+      "mean_value": 0.028748,
+      "p50_value": 0.012278,
+      "p90_value": 0.073927,
+      "p99_value": 0.219433,
+      "valid_mask_cells": 122542
+    },
+    "09_early_modern_confessional_mercantile": {
+      "active_cells": 91076,
+      "filename": "09_early_modern_mercantile.png",
+      "max_value": 3.757162,
+      "mean_value": 0.078091,
+      "p50_value": 0.035795,
+      "p90_value": 0.198845,
+      "p99_value": 0.574705,
+      "valid_mask_cells": 122542
+    },
+    "10_industrial_and_imperial_pre_census": {
+      "active_cells": 98122,
+      "filename": "10_industrial_and_imperial_pre_census.png",
+      "max_value": 1.961848,
+      "mean_value": 0.032458,
+      "p50_value": 0.012655,
+      "p90_value": 0.08667,
+      "p99_value": 0.24448,
+      "valid_mask_cells": 122542
+    }
+  },
+  "median_voronoi_radius_km": 20.49,
+  "p90_voronoi_radius_km": 26.17,
+  "raw_tau1_dimensionless": 1.3685,
+  "residual_kriging_wls_betas": {
+    "01_palaeolithic_mesolithic": {
+      "beta_0_hab": 0.3318,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0691,
+      "beta_3_fluvial": 0.1179,
+      "beta_4_coastal": 0.1131
+    },
+    "02_neolithic_chalcolithic": {
+      "beta_0_hab": 0.1333,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0625,
+      "beta_4_coastal": 0.099
+    },
+    "03_bronze_age": {
+      "beta_0_hab": 0.0358,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0273,
+      "beta_4_coastal": 0.091
+    },
+    "04_iron_age_classical_greece": {
+      "beta_0_hab": 0.0115,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0187,
+      "beta_4_coastal": 0.0831
+    },
+    "05_roman_and_free_germania": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0121,
+      "beta_4_coastal": 0.0803
+    },
+    "06_late_antiquity_migration_early_mediaeval": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0484
+    },
+    "07_high_mediaeval_viking_al_andalus": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0194
+    },
+    "08_late_mediaeval_black_death_ottoman_advance": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "09_early_modern_confessional_mercantile": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "10_industrial_and_imperial_pre_census": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    }
+  },
+  "tau1_dimensionless": 1.299,
+  "tau2_dimensionless": 2.7928,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 2,
+  "valid_cells": 122542,
+  "variogram_models": {
+    "01_palaeolithic_mesolithic": {
+      "c0_nugget": 0.000022,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 32.84,
+      "empirical_gammas": [
+        0.000047,
+        0.000103,
+        0.000178,
+        0.000194,
+        0.000249,
+        0.000295,
+        0.00033,
+        0.000357,
+        0.00038
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6027,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.3318,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0691,
+        "beta_3_fluvial": 0.1179,
+        "beta_4_coastal": 0.1131
+      },
+      "residual_r2": 0.9989,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "02_neolithic_chalcolithic": {
+      "c0_nugget": 0.000045,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 23.23,
+      "empirical_gammas": [
+        0.000083,
+        0.000314,
+        0.000375,
+        0.000403,
+        0.000451,
+        0.000512,
+        0.000556,
+        0.000609,
+        0.000654
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.1339,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1333,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0625,
+        "beta_4_coastal": 0.099
+      },
+      "residual_r2": 0.9986,
+      "tau1_dimensionless": 1.1339,
+      "tau2_dimensionless": 2.438
+    },
+    "03_bronze_age": {
+      "c0_nugget": 0.000279,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 33.09,
+      "empirical_gammas": [
+        0.000302,
+        0.000352,
+        0.000442,
+        0.000487,
+        0.000538,
+        0.000588,
+        0.000634,
+        0.000667,
+        0.000704
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.3801,
+      "raw_tau1_dimensionless": 1.6151,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0358,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0273,
+        "beta_4_coastal": 0.091
+      },
+      "residual_r2": 0.9557,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "04_iron_age_classical_greece": {
+      "c0_nugget": 0.000046,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 24.65,
+      "empirical_gammas": [
+        0.000104,
+        0.000229,
+        0.000297,
+        0.000338,
+        0.000383,
+        0.00042,
+        0.000453,
+        0.000485,
+        0.000519
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.2031,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0115,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0187,
+        "beta_4_coastal": 0.0831
+      },
+      "residual_r2": 0.9986,
+      "tau1_dimensionless": 1.2031,
+      "tau2_dimensionless": 2.5866
+    },
+    "05_roman_and_free_germania": {
+      "c0_nugget": 0.0002,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 29.4,
+      "empirical_gammas": [
+        0.000309,
+        0.000514,
+        0.000737,
+        0.000779,
+        0.000931,
+        0.001088,
+        0.001191,
+        0.00132,
+        0.001449
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0674,
+      "nugget_to_sill_ratio": 0.0631,
+      "raw_nugget_to_sill_ratio": 0.0631,
+      "raw_tau1_dimensionless": 1.4347,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0121,
+        "beta_4_coastal": 0.0803
+      },
+      "residual_r2": 0.9974,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_late_antiquity_migration_early_mediaeval": {
+      "c0_nugget": 0.000048,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 31.07,
+      "empirical_gammas": [
+        0.000092,
+        0.000163,
+        0.000284,
+        0.000312,
+        0.000371,
+        0.000432,
+        0.000477,
+        0.000528,
+        0.000569
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5164,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0484
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_high_mediaeval_viking_al_andalus": {
+      "c0_nugget": 0.000083,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 24.64,
+      "empirical_gammas": [
+        0.000185,
+        0.000337,
+        0.000455,
+        0.000485,
+        0.000534,
+        0.000594,
+        0.000642,
+        0.000685,
+        0.000766
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0601,
+      "nugget_to_sill_ratio": 0.0567,
+      "raw_nugget_to_sill_ratio": 0.0567,
+      "raw_tau1_dimensionless": 1.2026,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0194
+      },
+      "residual_r2": 0.9972,
+      "tau1_dimensionless": 1.2026,
+      "tau2_dimensionless": 2.5857
+    },
+    "08_late_mediaeval_black_death_ottoman_advance": {
+      "c0_nugget": 0.000009,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 31.11,
+      "empirical_gammas": [
+        0.000014,
+        0.000021,
+        0.000057,
+        0.000061,
+        0.000067,
+        0.000074,
+        0.00008,
+        0.000084,
+        0.000093
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5183,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9987,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "09_early_modern_confessional_mercantile": {
+      "c0_nugget": 0.000024,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 28.31,
+      "empirical_gammas": [
+        0.000059,
+        0.000093,
+        0.000167,
+        0.000173,
+        0.000193,
+        0.000213,
+        0.00023,
+        0.000248,
+        0.000282
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.3817,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9986,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "10_industrial_and_imperial_pre_census": {
+      "c0_nugget": 0.000012,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 30.13,
+      "empirical_gammas": [
+        0.000029,
+        0.000037,
+        0.000091,
+        0.000092,
+        0.000104,
+        0.000112,
+        0.000119,
+        0.000126,
+        0.000139
+      ],
+      "empirical_u_lags": [
+        0.6916,
+        1.2641,
+        1.7987,
+        2.5343,
+        3.5529,
+        4.8822,
+        6.7453,
+        9.3633,
+        12.7212
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.4704,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.999,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0.0103,
+  "arch_regional_share": 0.9897,
+  "source_provenance_breakdown": {
+    "ireland_nms_smr": {
+      "count": 40585,
+      "source_tier": "national_regional_register"
+    },
+    "finland_museovirasto": {
+      "count": 27658,
+      "source_tier": "national_regional_register"
+    },
+    "france_merimee_pop": {
+      "count": 23329,
+      "source_tier": "national_regional_register"
+    },
+    "denmark_fund_og_fortidsminder": {
+      "count": 18961,
+      "source_tier": "national_regional_register"
+    },
+    "dare_roman_empire": {
+      "count": 15740,
+      "source_tier": "academic_monograph_table"
+    },
+    "c14bazaar_europe": {
+      "count": 15338,
+      "source_tier": "global_radiocarbon"
+    },
+    "uk_historic_england_nhle": {
+      "count": 12911,
+      "source_tier": "national_regional_register"
+    },
+    "pleiades_antiquity": {
+      "count": 11617,
+      "source_tier": "academic_monograph_table"
+    },
+    "germany_idai_gazetteer": {
+      "count": 7718,
+      "source_tier": "national_regional_register"
+    },
+    "archatlas_2020_europe": {
+      "count": 5074,
+      "source_tier": "academic_monograph_table"
+    },
+    "poland_nid_zra": {
+      "count": 3412,
+      "source_tier": "national_regional_register"
+    },
+    "wikidata_arch_supplement": {
+      "count": 1944,
+      "source_tier": "global_crowd_wikidata_osm"
+    },
+    "aadr_v66_europe_adna": {
+      "count": 1684,
+      "source_tier": "academic_monograph_table"
+    },
+    "greenland_nka_nunniffiit": {
+      "count": 1281,
+      "source_tier": "national_regional_register"
+    },
+    "italy_iccd_arco": {
+      "count": 591,
+      "source_tier": "national_regional_register"
+    },
+    "netherlands_rce_cho": {
+      "count": 528,
+      "source_tier": "national_regional_register"
+    },
+    "france_inrap_national": {
+      "count": 491,
+      "source_tier": "national_regional_register"
+    },
+    "belgium_flanders_vioe": {
+      "count": 184,
+      "source_tier": "national_regional_register"
+    },
+    "europe_scholarly_catalogue": {
+      "count": 72,
+      "source_tier": "academic_monograph_table"
+    },
+    "crowd_share": 0.0103,
+    "regional_share": 0.9897
+  },
+  "jurisdiction_arch_coverage": {
+    "western_europe": {
+      "total_sites": 95550,
+      "regional_register_sites": 78215,
+      "monograph_sites": 9332,
+      "global_c14_sites": 7997,
+      "crowd_sites": 6,
+      "regional_sources": [
+        "aadr_v66_europe_adna",
+        "archatlas_2020_europe",
+        "belgium_flanders_vioe",
+        "dare_roman_empire",
+        "europe_scholarly_catalogue",
+        "france_inrap_national",
+        "france_merimee_pop",
+        "germany_idai_gazetteer",
+        "ireland_nms_smr",
+        "italy_iccd_arco",
+        "netherlands_rce_cho",
+        "pleiades_antiquity",
+        "uk_historic_england_nhle"
+      ],
+      "regional_sites": 87547
+    },
+    "central_europe": {
+      "total_sites": 20207,
+      "regional_register_sites": 10702,
+      "monograph_sites": 6726,
+      "global_c14_sites": 2260,
+      "crowd_sites": 519,
+      "regional_sources": [
+        "aadr_v66_europe_adna",
+        "archatlas_2020_europe",
+        "dare_roman_empire",
+        "denmark_fund_og_fortidsminder",
+        "europe_scholarly_catalogue",
+        "finland_museovirasto",
+        "france_inrap_national",
+        "france_merimee_pop",
+        "germany_idai_gazetteer",
+        "greenland_nka_nunniffiit",
+        "netherlands_rce_cho",
+        "pleiades_antiquity",
+        "poland_nid_zra"
+      ],
+      "regional_sites": 17428
+    },
+    "northern_europe": {
+      "total_sites": 49367,
+      "regional_register_sites": 46232,
+      "monograph_sites": 1171,
+      "global_c14_sites": 1610,
+      "crowd_sites": 354,
+      "regional_sources": [
+        "aadr_v66_europe_adna",
+        "archatlas_2020_europe",
+        "dare_roman_empire",
+        "denmark_fund_og_fortidsminder",
+        "europe_scholarly_catalogue",
+        "finland_museovirasto",
+        "germany_idai_gazetteer",
+        "greenland_nka_nunniffiit",
+        "pleiades_antiquity",
+        "poland_nid_zra"
+      ],
+      "regional_sites": 47403
+    },
+    "southern_europe": {
+      "total_sites": 18757,
+      "regional_register_sites": 2278,
+      "monograph_sites": 13357,
+      "global_c14_sites": 2904,
+      "crowd_sites": 218,
+      "regional_sources": [
+        "aadr_v66_europe_adna",
+        "archatlas_2020_europe",
+        "dare_roman_empire",
+        "europe_scholarly_catalogue",
+        "france_merimee_pop",
+        "germany_idai_gazetteer",
+        "italy_iccd_arco",
+        "pleiades_antiquity"
+      ],
+      "regional_sites": 15635
+    },
+    "balkans": {
+      "total_sites": 5237,
+      "regional_register_sites": 222,
+      "monograph_sites": 3601,
+      "global_c14_sites": 567,
+      "crowd_sites": 847,
+      "regional_sources": [
+        "aadr_v66_europe_adna",
+        "archatlas_2020_europe",
+        "dare_roman_empire",
+        "europe_scholarly_catalogue",
+        "germany_idai_gazetteer",
+        "pleiades_antiquity"
+      ],
+      "regional_sites": 3823
+    }
+  },
+  "subadmin_hgis_mass_conservation": {
+    "deferred_to_stage_a": true,
+    "scaling_mode": "discrete_scanline"
+  }
+}

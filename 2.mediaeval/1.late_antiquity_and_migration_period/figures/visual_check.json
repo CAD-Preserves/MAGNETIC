@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "late_antiquity_and_migration_period_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Late Antiquity, the Migration Period and Early Mediaeval Europe (250-800) rendering all 10 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "late_antiquity_and_migration_period_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 800 sub-regional density chart for Late Antiquity, the Migration Period and Early Mediaeval Europe led by Lombard & Byzantine Italy (18,0 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "late_antiquity_and_migration_period_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Late Antiquity. the Migration Period and Early Mediaeval Europe (n=4.267 sites led by Istanbul) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

@@ -1,0 +1,845 @@
+{
+  "approved_at": "2026-12-07T20:45:00.950Z",
+  "auditor_conv_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "achaemenid_satrapies_500bc",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/iter_5_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:01:55.789Z",
+      "source": "Talbert 2000 (Barrington Atlas); Herodotus Histories V-VII",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "roman_republic_shepherd_200_100bc",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/iter_1_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:01:55.866Z",
+      "source": "Shepherd 1911 (Historical Atlas); Talbert 2000 (Barrington Atlas)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "hispania_republic_197bc",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/hispania_republic_197bc/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:01:55.952Z",
+      "source": "Cornell et al. 1995; Talbert 2000 (Barrington Atlas)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ostrogothic_italy_508",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ostrogothic_italy_508/iter_2_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:01:56.033Z",
+      "source": "Shepherd 1911; Heather 1996 (The Goths)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "visigothic_586_711",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/visigothic_586_711/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.247Z",
+      "source": "Collins 2004 (Visigothic Spain); Shepherd 1911",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "merovingian_gaul_628",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/iter_2_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.336Z",
+      "source": "Longnon 1878 (Géographie de la Gaule au VIe siècle); Wood 1994",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "carolingian_verdun_843",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/carolingian_verdun_843/iter_7_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.428Z",
+      "source": "Longnon 1885 (Atlas historique de la France); McKitterick 1983",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "byzantine_greece_900",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/iter_7_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.520Z",
+      "source": "Treadgold 1995; Haldon 1999; Pertusi 1952 (De Thematibus)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "cordoba_coras_900",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_coras_900/iter_13_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.610Z",
+      "source": "Lévi-Provençal 1950 (Histoire de l'Espagne musulmane); Vallvé 1986",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "cordoba_caliphate_1000",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/iter_1_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:22.699Z",
+      "source": "Lévi-Provençal 1950; Kennedy 1996 (Muslim Spain and Portugal)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "byzantine_themes_1025",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_themes_1025/qa/byzantine_themes_1025_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_themes_1025/iter_2_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/byzantine_themes_1025/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.099Z",
+      "source": "Treadgold 1995; Nesbitt and Oikonomides 1991-2009",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "france_1000",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/france_1000/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.186Z",
+      "source": "Longnon 1885 (Atlas historique de la France); Dunbabin 2000",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "hre_11c",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/hre_11c/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.276Z",
+      "source": "Droysen 1886 (Allgemeiner historischer Handatlas); Reuter 1991",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "france_1154",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/france_1154/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.364Z",
+      "source": "Longnon 1885 (Atlas historique de la France); Baldwin 1986",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "rumelia_1530_sanjaks",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/svg_extract/rumelia_1530_sanjaks/iter_1_numbered_overview.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.449Z",
+      "source": "Pitcher 1972 (An Historical Geography of the Ottoman Empire); BOA Tapu Tahrir",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ottoman_1566",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/iter_1_numbered_overview.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/atomic_id_hr.png"
+      ],
+      "recorded_at": "2026-12-07T06:02:30.534Z",
+      "source": "Pitcher 1972; Magocsi 2002 (Historical Atlas of Central Europe)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "hansen_polis_2004",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_-400.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_-300.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_-400.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_-300.png"
+      ],
+      "recorded_at": "2026-12-07T07:18:37.617Z",
+      "source": "Hansen and Nielsen 2004 (An Inventory of Archaic and Classical Poleis)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "rom_dare_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_0.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_0.png"
+      ],
+      "recorded_at": "2026-12-07T07:33:55.038Z",
+      "source": "Åhlfeldt 2020 (Digital Atlas of the Roman Empire); Talbert 2000",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "uk_kain_oliver_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1800.png"
+      ],
+      "recorded_at": "2026-12-07T07:33:55.127Z",
+      "source": "Kain and Oliver 2001 (Historic Parishes and Counties of England, Wales and Scotland)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "fr_larhra_subd_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1700.png"
+      ],
+      "recorded_at": "2026-12-07T07:33:55.215Z",
+      "source": "LARHRA Geo-Historique (Subdélégations et Généralités 1789)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "pl_ihpan_16c_parishes_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1700.png"
+      ],
+      "recorded_at": "2026-12-07T07:33:55.296Z",
+      "source": "IH PAN Atlas Historyczny Polski (Polish Academy of Sciences)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "fr_sgf_ch_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.124Z",
+      "source": "Statistique Générale de la France; Motte et al. 2003 (Paroisses et communes)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ah_histogis_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.217Z",
+      "source": "MPIDR Mosaic Historical GIS (Austria-Hungary 1910); HistoGIS ACDH-CH",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "ro_rohgis_plasa_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1930.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.306Z",
+      "source": "ROHGIS (Historical Atlas of Romania 1930 Census)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "dk_digdag_parishes_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1800.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1800.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1950.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.402Z",
+      "source": "DigDag (Digital Atlas over Danmarks Historisk-Administrative Geografi)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "fr_francen_cantons_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1930.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.495Z",
+      "source": "FranceN / ANR Historical Cantons of France (1806-1896)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "de_mpidr_1871_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1900.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.584Z",
+      "source": "MPIDR Mosaic Historical GIS (German Empire 1871)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "de_weimar_reich_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1930.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.673Z",
+      "source": "Statistisches Reichsamt Weimar and Reich Tax Districts GIS (1926-1937)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "ah_gista_jaras_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1900.png"
+      ],
+      "recorded_at": "2026-12-07T07:57:23.765Z",
+      "source": "GISTA Historical GIS of Hungary and Croatia-Slavonia (1910); KSH",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "de_bkg_coldwar_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:42.731Z",
+      "source": "Bundesamt für Kartographie und Geodäsie (BKG Historical Borders 1955-1990)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "pl_ihpan_prl_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:42.822Z",
+      "source": "IH PAN Polish People's Republic GIS (GUS 1950-1975)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "fr_trfgis_arr_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:42.932Z",
+      "source": "TRF-GIS France (1870-1940); INSEE",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "se_riksarkivet_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:43.047Z",
+      "source": "Riksarkivet Sweden (National Archives Historical Administrative GIS)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "yu_szs_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:43.143Z",
+      "source": "OpenHistoricalMap SFR Yugoslavia; SZS Yugoslavia Censuses (1953-1991)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "de_bkg_coldwar_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:43.241Z",
+      "source": "Bundesamt für Kartographie und Geodäsie (BKG Historical Borders 1955-1990)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "fi_mml_kunnat_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1980.png"
+      ],
+      "recorded_at": "2026-12-07T08:57:43.354Z",
+      "source": "Maanmittauslaitos (National Land Survey of Finland)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "magnetic_v9_remediated_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/MAGNETIC_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T18:01:35.625Z",
+      "source": "OpenHistoricalMap; HGIS Germany; INE Spain; Statistics Norway; ONS UK; INSEE; ISTAT; Eurovision/Eurostat NUTS; Protocol 9.0 Remediated",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "magnetic_v9_remediated_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/MAGNETIC_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T18:01:35.684Z",
+      "source": "HGIS Germany; Galloway Prussia; INE Spain; TRF-GIS France; ISTAT; OHM; GISta; NLGIS; Eurostat NUTS; Protocol 9.0 Remediated",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "magnetic_v9_remediated_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/MAGNETIC_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T18:01:46.332Z",
+      "source": "Statistisches Reichsamt Weimar; BKG; Eurostat LAU; FranceN; GISta; ROHGIS; Maanmittauslaitos; Protocol 9.0 Remediated",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "MAGNETIC",
+  "round": 1,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Manual orchestrator approval per user instruction after verifying Scotland/England/NI boundaries, Luxembourg ADM1 1795-2026 (all 12 cantons in 2024), all European enclaves, task-2146 shard audit (errors=0), and task-2195 subadmin mask audit (errors=0)."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T20:35:56.749Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "achaemenid_satrapies_500bc",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (achaemenid_satrapies_500bc, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/achaemenid_satrapies_500bc/qa/achaemenid_satrapies_500bc_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:56.852Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "roman_republic_shepherd_200_100bc",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (roman_republic_shepherd_200_100bc, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/roman_republic_shepherd_200_100bc/qa/roman_republic_shepherd_200_100bc_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:56.950Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "hispania_republic_197bc",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (hispania_republic_197bc, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hispania_republic_197bc_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.056Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "ostrogothic_italy_508",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (ostrogothic_italy_508, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/ostrogothic_italy_508_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.132Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "visigothic_586_711",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (visigothic_586_711, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/visigothic_586_711_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.227Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "merovingian_gaul_628",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (merovingian_gaul_628, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/merovingian_gaul_628/qa/merovingian_gaul_628_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.338Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "carolingian_verdun_843",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (carolingian_verdun_843, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/carolingian_verdun_843_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.435Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "byzantine_greece_900",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (byzantine_greece_900, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_greece_900/qa/byzantine_greece_900_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.545Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "cordoba_coras_900",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (cordoba_coras_900, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/cordoba_coras_900_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.645Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "cordoba_caliphate_1000",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (cordoba_caliphate_1000, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/cordoba_caliphate_1000/qa/cordoba_caliphate_1000_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.740Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "byzantine_themes_1025",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (byzantine_themes_1025, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/byzantine_themes_1025/qa/byzantine_themes_1025_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.835Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "france_1000",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (france_1000, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1000_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:57.930Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "hre_11c",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (hre_11c, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/hre_11c_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:58.007Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "france_1154",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (france_1154, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/france_1154_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:58.094Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "rumelia_1530_sanjaks",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (rumelia_1530_sanjaks, tier svg_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa/rumelia_1530_sanjaks_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:58.302Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "ottoman_1566",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (ottoman_1566, tier raster_traced) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/parsed/harbinger/ottoman_1566/qa/ottoman_1566_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:58.479Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "hansen_polis_2004",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (hansen_polis_2004, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_-400.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:58.981Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "rom_dare_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (rom_dare_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_0.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.055Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "uk_kain_oliver_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (uk_kain_oliver_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.134Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "fr_larhra_subd_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (fr_larhra_subd_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.223Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "pl_ihpan_16c_parishes_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (pl_ihpan_16c_parishes_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.312Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "fr_sgf_ch_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (fr_sgf_ch_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.390Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "ah_histogis_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (ah_histogis_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.505Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "ro_rohgis_plasa_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (ro_rohgis_plasa_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.564Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "dk_digdag_parishes_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (dk_digdag_parishes_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.714Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "fr_francen_cantons_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (fr_francen_cantons_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.780Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "de_mpidr_1871_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (de_mpidr_1871_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.870Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "de_weimar_reich_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (de_weimar_reich_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.923Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "ah_gista_jaras_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (ah_gista_jaras_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:35:59.976Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "de_bkg_coldwar_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (de_bkg_coldwar_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.050Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "pl_ihpan_prl_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (pl_ihpan_prl_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.105Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "fr_trfgis_arr_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (fr_trfgis_arr_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.161Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "se_riksarkivet_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (se_riksarkivet_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.213Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "yu_szs_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (yu_szs_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.265Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "de_bkg_coldwar_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (de_bkg_coldwar_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.318Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "fi_mml_kunnat_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (fi_mml_kunnat_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.370Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "magnetic_v9_remediated_adm1",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (magnetic_v9_remediated_adm1, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm1/qa_adm1_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.429Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "magnetic_v9_remediated_adm2",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (magnetic_v9_remediated_adm2, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm2/qa_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T20:36:00.489Z",
+      "auditor_id": "ff54852f-dfd5-46f8-b5a8-43e3ac165f6a",
+      "layer_id": "magnetic_v9_remediated_adm3",
+      "notes": "Manual orchestrator PASS after visual QA inspection of ADM1-ADM3 plots (magnetic_v9_remediated_adm3, tier hgis_vector) and verified fixes for Scotland/England/NI, Luxembourg ADM1 1795-2026, all European enclaves, and 0-error shard/mask audits.",
+      "png": "histmap/1.data_raw/population_regional/MAGNETIC/_shared/subadmin/qa_visuals/mag_qa_visuals/adm3/qa_adm3_1900.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "4af38973-d264-4355-be86-1a034e09dfff"
+}

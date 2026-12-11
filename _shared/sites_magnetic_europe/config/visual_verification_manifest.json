@@ -1,0 +1,63 @@
+{
+  "domain": "sites_magnetic_europe",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T11:14:27Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_magnetic_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Four-panel reconciled rural population density verification (189.118 sites) at 1000 AD (p95=17,6/km2), 1400 AD (p95=30,2/km2), 1880 AD (p95=148,5/km2), and 2020 AD (p95=408,4/km2), showing crisp Alpine/Scandinavian relief voids, Rhine-Po-Lowlands corridors, and modern urban emergence."
+    },
+    {
+      "file": "europe_hgis_regimes_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Four-panel non-anachronistic HGIS polygons: (A) 1800 (n=266/267 units; France, HRE 1792, UK/IE, Sweden, Iberia, eastern null gaps), (B) 1880 DE Reich/Habsburg/DEMOPAST IT (n=473/475, unclipped title), (C) 1930 Versailles/Trianon (n=1379/1382), and (D) 2010 NUTS-3 (n=1271/1282)."
+    },
+    {
+      "file": "europe_historical_epochs_atlas.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Twelve-panel substrata atlas (1000 BC to 2010 AD, Europe zoom) tracing continuous 5-arcminute fluvial and coastal population corridors from antiquity through 1300 AD peak, 1500 AD recovery, 1880-1910 industrial clusters, and 1950-2010 NUTS-3 with zero anachronistic border cliffs."
+    },
+    {
+      "file": "europe_kriged_horizons_atlas.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Eight-panel archaeological kriged intensity atlas from 03 Bronze Age through 10 Industrial Pre-1871 (Europe zoom), displaying crisp 5-arcminute fluvial valleys, Alpine/Pyrenean/Carpathian topographic lows, strong Aegean/Italian/Rhine signals, and unpopulated Norwegian mountain voids."
+    },
+    {
+      "file": "europe_subadmin_dasymetric_audit.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Four-panel dasymetric audit (worst unit/country rel. err = 5.552e-08): (A) Roman & Free Germania krige (n=3.827 catchments), (B) 1880 HGIS polygons (n=474: 0 NUTS), (C) 1880 AD dasymetric substrata (popc_1880.png), and (D) 2010 AD NUTS-3 substrata (n=1282 units)."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Four-panel mid-period audit: (A) 4718 observation catchments covering Europe, Iceland, and North Africa, (B) kriged 06_late_antiquity_migration.png surface with unclipped title, (C) popc_1000.png fluvial/coastal texture, and (D) gradient sharpness concentrated along Alpine/Nordic relief."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Four-panel late-period audit: (A) 4718 catchments extending to Greenland/Jan Mayen coasts, (B) kriged 09_early_modern_mercantile.png surface with unclipped title, (C) popc_900.png showing Po/Rhine/Danube corridors, and (D) spatial gradient sharpness map without border walls."
+    }
+  ]
+}

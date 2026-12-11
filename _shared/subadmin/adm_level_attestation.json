@@ -1,0 +1,5263 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "MAGNETIC",
+  "updated_at_utc": "2026-12-07T20:23:56Z",
+  "entries": [
+    {
+      "year": -10000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -10000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -10000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -9000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -8000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -7000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -6000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -5000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -4000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -3000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -2000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1500,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1400,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1300,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1200,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1100,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1000,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -1000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -900,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -800,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -700,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -600,
+      "adm_level": 1,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "Pre-state Palaeolithic/Neolithic/Bronze/Early Iron Age societies lacked territorial sub-administrative divisions."
+    },
+    {
+      "year": -500,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 2.37,
+      "unit_count": 1,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": -500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": -500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": -400,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.85,
+      "unit_count": 27,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": -400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": -400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": -300,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.85,
+      "unit_count": 27,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": -300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": -300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": -200,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.09,
+      "unit_count": 10,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": -200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": -200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": -100,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 13.48,
+      "unit_count": 12,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": -100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": -100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 0,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 38.7,
+      "unit_count": 38,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 0,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 0,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 100,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 41.44,
+      "unit_count": 39,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 100,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 200,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 41.44,
+      "unit_count": 39,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 200,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 300,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 39.97,
+      "unit_count": 31,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 300,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 400,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 38.74,
+      "unit_count": 72,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 400,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 500,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 14.01,
+      "unit_count": 22,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 500,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 500,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 600,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 27.43,
+      "unit_count": 36,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 600,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 600,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 700,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 24.39,
+      "unit_count": 29,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 700,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 700,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 800,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 34.93,
+      "unit_count": 45,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 800,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 800,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 900,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 27.71,
+      "unit_count": 54,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 900,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 900,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1000,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 37.77,
+      "unit_count": 59,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1000,
+      "adm_level": 2,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM2 divisions unattested in classical antiquity / early medieval Europe."
+    },
+    {
+      "year": 1000,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1100,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 37.14,
+      "unit_count": 145,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1100,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.54,
+      "unit_count": 52,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1100,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1200,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 30.68,
+      "unit_count": 148,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1200,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 21.74,
+      "unit_count": 329,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1200,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1300,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 34.54,
+      "unit_count": 225,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1300,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 21.74,
+      "unit_count": 329,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1300,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1400,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 88.02,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1400,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 21.74,
+      "unit_count": 339,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1400,
+      "adm_level": 3,
+      "status": "NOT_ATTESTED",
+      "coverage_pct": 0,
+      "unit_count": 0,
+      "notes": "ADM3 local municipal/district cadastres unattested prior to early modern / modern fiscal registers."
+    },
+    {
+      "year": 1500,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.85,
+      "unit_count": 484,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1500,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 64.85,
+      "unit_count": 498,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1500,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.35,
+      "unit_count": 2020,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1600,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.12,
+      "unit_count": 405,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1600,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.35,
+      "unit_count": 592,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1600,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.41,
+      "unit_count": 2019,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1700,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.4,
+      "unit_count": 425,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1700,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 41.66,
+      "unit_count": 1286,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1700,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.27,
+      "unit_count": 2023,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1710,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.89,
+      "unit_count": 425,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1710,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 41.47,
+      "unit_count": 1287,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1710,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.27,
+      "unit_count": 2023,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1720,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.07,
+      "unit_count": 425,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1720,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 42.48,
+      "unit_count": 1286,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1720,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.31,
+      "unit_count": 2019,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1730,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.36,
+      "unit_count": 409,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1730,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 43.99,
+      "unit_count": 1287,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1730,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.33,
+      "unit_count": 2003,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1740,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.67,
+      "unit_count": 409,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1740,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 43.59,
+      "unit_count": 1285,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1740,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.34,
+      "unit_count": 1999,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1750,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.41,
+      "unit_count": 409,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1750,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 44.1,
+      "unit_count": 1285,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1750,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.38,
+      "unit_count": 1998,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1760,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.41,
+      "unit_count": 409,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1760,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 44.1,
+      "unit_count": 1285,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1760,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.38,
+      "unit_count": 1998,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1770,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.86,
+      "unit_count": 409,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1770,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 43.85,
+      "unit_count": 1286,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1770,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 3.36,
+      "unit_count": 1997,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1780,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.46,
+      "unit_count": 402,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1780,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 45.31,
+      "unit_count": 1304,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1780,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 2.84,
+      "unit_count": 1693,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1790,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 452,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1790,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.76,
+      "unit_count": 695,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1790,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 2.84,
+      "unit_count": 1693,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1800,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.73,
+      "unit_count": 471,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1800,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 45.62,
+      "unit_count": 1062,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1800,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 0.93,
+      "unit_count": 794,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1810,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.89,
+      "unit_count": 458,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1810,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 43.92,
+      "unit_count": 1063,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1810,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.68,
+      "unit_count": 3678,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1820,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.95,
+      "unit_count": 443,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1820,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 57.43,
+      "unit_count": 1300,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1820,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.72,
+      "unit_count": 3604,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1830,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.95,
+      "unit_count": 458,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1830,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 58.24,
+      "unit_count": 1652,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1830,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.72,
+      "unit_count": 3604,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1840,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.92,
+      "unit_count": 440,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1840,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 70.04,
+      "unit_count": 1695,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1840,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.71,
+      "unit_count": 3604,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1850,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.95,
+      "unit_count": 452,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1850,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 68.42,
+      "unit_count": 1627,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1850,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 1.05,
+      "unit_count": 794,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1860,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.81,
+      "unit_count": 454,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1860,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 63.2,
+      "unit_count": 1623,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1860,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 11.84,
+      "unit_count": 3650,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1870,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.66,
+      "unit_count": 403,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1870,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 71.01,
+      "unit_count": 1985,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1870,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 23.86,
+      "unit_count": 4963,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1880,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.69,
+      "unit_count": 412,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1880,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.4,
+      "unit_count": 1910,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1880,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 23.57,
+      "unit_count": 4866,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1890,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.81,
+      "unit_count": 423,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1890,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.34,
+      "unit_count": 1910,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1890,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 23.5,
+      "unit_count": 4865,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1900,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.81,
+      "unit_count": 426,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1900,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.34,
+      "unit_count": 1930,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1900,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 23.5,
+      "unit_count": 4865,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1910,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 98.98,
+      "unit_count": 426,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1910,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.35,
+      "unit_count": 1947,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1910,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 23.54,
+      "unit_count": 4865,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1920,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.04,
+      "unit_count": 508,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1920,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 61.13,
+      "unit_count": 2204,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1920,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 18.49,
+      "unit_count": 4754,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1930,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.9,
+      "unit_count": 501,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1930,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 61.83,
+      "unit_count": 2187,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1930,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 19.08,
+      "unit_count": 4823,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1940,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 77.16,
+      "unit_count": 390,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1940,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 48.08,
+      "unit_count": 1064,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1940,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 8.54,
+      "unit_count": 814,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1950,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.59,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1950,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.29,
+      "unit_count": 2310,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1950,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.58,
+      "unit_count": 2035,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1951,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1951,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.29,
+      "unit_count": 2312,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1951,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.58,
+      "unit_count": 2035,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1952,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1952,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.29,
+      "unit_count": 2312,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1952,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.84,
+      "unit_count": 2042,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1953,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1953,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.29,
+      "unit_count": 2312,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1953,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.84,
+      "unit_count": 2042,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1954,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1954,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.29,
+      "unit_count": 2312,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1954,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.84,
+      "unit_count": 2042,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1955,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1955,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.28,
+      "unit_count": 2312,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1955,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.83,
+      "unit_count": 2042,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1956,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1956,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2391,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1956,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.85,
+      "unit_count": 2042,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1957,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1957,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2388,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1957,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2048,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1958,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1958,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2388,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1958,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2048,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1959,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1959,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2388,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1959,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1960,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1960,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1960,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1961,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1961,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1961,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1962,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1962,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1962,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1963,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1963,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1963,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1964,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1964,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1964,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1965,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1965,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1965,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1966,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1966,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1966,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1967,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1967,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1967,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2049,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1968,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1968,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1968,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2024,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1969,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.64,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1969,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 74.79,
+      "unit_count": 2293,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1969,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 16.89,
+      "unit_count": 2024,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1970,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.62,
+      "unit_count": 465,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1970,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 1942,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1970,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.6,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1971,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.62,
+      "unit_count": 465,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1971,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.93,
+      "unit_count": 2035,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1971,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.6,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1972,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.62,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1972,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.93,
+      "unit_count": 2035,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1972,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.6,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1973,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.62,
+      "unit_count": 464,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1973,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2030,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1973,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.6,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1974,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1974,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2011,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1974,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.6,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1975,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 504,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1975,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2533,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1975,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 17.59,
+      "unit_count": 2499,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1976,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 504,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1976,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2533,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1976,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 18.99,
+      "unit_count": 2779,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1977,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 504,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1977,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2533,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1977,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 18.99,
+      "unit_count": 2779,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1978,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 505,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1978,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2532,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1978,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 26.94,
+      "unit_count": 7483,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1979,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 506,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1979,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2532,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1979,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 26.94,
+      "unit_count": 7483,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1980,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 506,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1980,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2532,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1980,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 26.94,
+      "unit_count": 7483,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1981,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.58,
+      "unit_count": 506,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1981,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.92,
+      "unit_count": 2532,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1981,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 26.94,
+      "unit_count": 7483,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1982,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 434,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1982,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.91,
+      "unit_count": 2348,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1982,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1983,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 434,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1983,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.91,
+      "unit_count": 2348,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1983,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1984,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 434,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1984,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.91,
+      "unit_count": 2348,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1984,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1985,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 434,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1985,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.91,
+      "unit_count": 2348,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1985,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1986,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.6,
+      "unit_count": 434,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1986,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 73.91,
+      "unit_count": 2348,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1986,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1987,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.6,
+      "unit_count": 401,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1987,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 75.95,
+      "unit_count": 2396,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1987,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7800,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1988,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.6,
+      "unit_count": 401,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1988,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 75.95,
+      "unit_count": 2396,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1988,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7797,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1989,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.6,
+      "unit_count": 401,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1989,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 75.95,
+      "unit_count": 2396,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1989,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 36.49,
+      "unit_count": 7797,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1990,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.6,
+      "unit_count": 391,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1990,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 68.32,
+      "unit_count": 3050,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1990,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 37.23,
+      "unit_count": 8253,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1991,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.91,
+      "unit_count": 472,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1991,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 65.54,
+      "unit_count": 3114,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1991,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 35.74,
+      "unit_count": 8254,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1992,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 95.47,
+      "unit_count": 547,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1992,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 65.13,
+      "unit_count": 3187,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1992,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 40.44,
+      "unit_count": 11904,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1993,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 95.47,
+      "unit_count": 548,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1993,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 65.13,
+      "unit_count": 3194,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1993,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 40.44,
+      "unit_count": 11904,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1994,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.73,
+      "unit_count": 558,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1994,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 66.39,
+      "unit_count": 3243,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1994,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 40.44,
+      "unit_count": 11904,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1995,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.57,
+      "unit_count": 553,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1995,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 67.23,
+      "unit_count": 3235,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1995,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 41,
+      "unit_count": 12319,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1996,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.7,
+      "unit_count": 558,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1996,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 68.14,
+      "unit_count": 3157,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1996,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 46.65,
+      "unit_count": 13538,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1997,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.7,
+      "unit_count": 558,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1997,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 68.14,
+      "unit_count": 3157,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1997,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 46.65,
+      "unit_count": 13538,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1998,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 97.67,
+      "unit_count": 497,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1998,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 91.87,
+      "unit_count": 3218,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1998,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 70.33,
+      "unit_count": 16697,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1999,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 480,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1999,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 93.61,
+      "unit_count": 2112,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 1999,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 77.65,
+      "unit_count": 20314,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2000,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2000,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2000,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2001,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2001,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2001,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2002,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2002,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2002,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2003,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2003,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2003,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2004,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2004,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2004,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2005,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2005,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2005,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21531,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2006,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.41,
+      "unit_count": 486,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2006,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.06,
+      "unit_count": 2158,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2006,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 79.06,
+      "unit_count": 21532,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2007,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.43,
+      "unit_count": 449,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2007,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.94,
+      "unit_count": 1993,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2007,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 80.81,
+      "unit_count": 21090,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2008,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.43,
+      "unit_count": 431,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2008,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 94.94,
+      "unit_count": 1993,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2008,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 80.81,
+      "unit_count": 21090,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2009,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.43,
+      "unit_count": 431,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2009,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2092,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2009,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 80.81,
+      "unit_count": 21090,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2010,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.43,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2010,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2010,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 80.81,
+      "unit_count": 21090,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2011,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.43,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2011,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2011,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 82.77,
+      "unit_count": 21350,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2012,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2012,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2012,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 82.77,
+      "unit_count": 21349,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2013,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2013,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2013,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 82.77,
+      "unit_count": 21349,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2014,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2014,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2014,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2015,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2015,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2091,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2015,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2016,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2016,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2083,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2016,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2017,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2017,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2083,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2017,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2018,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2018,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2082,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2018,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2019,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2019,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.26,
+      "unit_count": 2082,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2019,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21494,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2020,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2020,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.25,
+      "unit_count": 2075,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2020,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2021,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2021,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.25,
+      "unit_count": 2075,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2021,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2022,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2022,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.25,
+      "unit_count": 2075,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2022,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2023,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2023,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.25,
+      "unit_count": 2075,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2023,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2024,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2024,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.28,
+      "unit_count": 2079,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2024,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2025,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2025,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.28,
+      "unit_count": 2079,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2025,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.11,
+      "unit_count": 21435,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2026,
+      "adm_level": 1,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 99.42,
+      "unit_count": 445,
+      "notes": "Attested European ADM1 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2026,
+      "adm_level": 2,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 96.27,
+      "unit_count": 2079,
+      "notes": "Attested European ADM2 polygons from primary HGIS/official GIS sources."
+    },
+    {
+      "year": 2026,
+      "adm_level": 3,
+      "status": "ATTESTED_COVERED",
+      "coverage_pct": 84.1,
+      "unit_count": 21434,
+      "notes": "Attested European ADM3 polygons from primary HGIS/official GIS sources."
+    }
+  ]
+}

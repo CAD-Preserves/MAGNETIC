@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "black_death_and_late_mediaeval_crisis_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for The Black Death and the Late Mediaeval Crisis across Europe (1347-1500) rendering all 11 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "black_death_and_late_mediaeval_crisis_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 1500 sub-regional density chart for The Black Death and the Late Mediaeval Crisis across Europe led by Italian Peninsula & Malta (35,3 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "black_death_and_late_mediaeval_crisis_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for The Black Death and the Late Mediaeval Crisis across Europe (n=1.943 sites led by Istanbul) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}

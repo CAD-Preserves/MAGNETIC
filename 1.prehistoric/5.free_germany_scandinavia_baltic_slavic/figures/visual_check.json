@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Antigravity Optical QA (read_file contact sheets qa_sheet_part1-3)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "free_germany_scandinavia_baltic_slavic_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers Equal-Area vector map for Free Germany, Scandinavia and the Baltic-Slavic North-East (1000BC-500AD) rendering all 7 sub-regions with dedicated Greenland Albers inset, bold outer boundary, unobstructed bottom legend and in-bounds callouts."
+    },
+    {
+      "file": "free_germany_scandinavia_baltic_slavic_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory and 500 sub-regional density chart for Free Germany, Scandinavia and the Baltic-Slavic North-East led by Elbe-Weser Germania Magna (8,4 inhab./km²) with smooth curves, European ticks and zero label clipping."
+    },
+    {
+      "file": "free_germany_scandinavia_baltic_slavic_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy for Free Germany. Scandinavia and the Baltic-Slavic North-East (n=2.226 sites led by Ad Flexum â€“ 4. MÃ¡riakÃ¡lnok â€“ OrszÃ¡gÃºti-dÅ±lÅ‘) with legible horizontal bars and plain European log-log rank-size ticks inside panel bounds."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-22T18:29:00Z"
+}
