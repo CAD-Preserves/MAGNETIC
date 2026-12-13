@@ -243241,14 +243241,22 @@
       "1659": 4826,
       "1700": 25000,
       "1732": 39000,
+      "1739": 43200,
+      "1740": 38400,
+      "1741": 36800,
       "1749": 46000,
       "1750": 58000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1740,
+      1741
+    ]
   },
   "Corlaer-Netherlands": {
     "name": "Corlaer",
@@ -295165,13 +295173,21 @@
       "1650": 17000,
       "1682": 64483,
       "1700": 60000,
+      "1739": 118500,
+      "1740": 109800,
+      "1741": 104200,
       "1750": 129000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1740,
+      1741
+    ]
   },
   "Ducey-Les Chéris-France": {
     "name": "Ducey-Les Chéris",
@@ -306419,15 +306435,23 @@
       "1600": 15000,
       "1650": 23000,
       "1678": 35000,
+      "1693": 37500,
+      "1696": 34200,
+      "1697": 33400,
       "1700": 36000,
       "1705": 35692,
       "1750": 57000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1696,
+      1697
+    ]
   },
   "Edingale-United Kingdom": {
     "name": "Edingale",
@@ -377519,15 +377543,23 @@
       "1600": 8000,
       "1650": 10000,
       "1660": 14678,
+      "1692": 14200,
+      "1696": 12600,
+      "1697": 12200,
       "1700": 13000,
       "1708": 12766,
       "1750": 25000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1696,
+      1697
+    ]
   },
   "Glasnevin-Ireland": {
     "name": "Glasnevin",
@@ -426278,14 +426310,22 @@
       "1550": 2420,
       "1600": 2640,
       "1650": 2530,
+      "1692": 2920,
+      "1696": 2150,
+      "1697": 2080,
       "1700": 2860,
       "1750": 3300
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017"
     ],
     "provenance_source": "Viabundus_Premodern_Europe_1350_1650",
-    "found.yr": 1550
+    "found.yr": 1550,
+    "_shock_years": [
+      1696,
+      1697
+    ]
   },
   "Helston-United Kingdom": {
     "name": "Helston",
@@ -577096,13 +577136,21 @@
       "1650": 5745,
       "1659": 3105,
       "1700": 11000,
+      "1739": 15800,
+      "1740": 14100,
+      "1741": 13200,
       "1750": 20712
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "De_Vries_1984_European_Urbanization_1500_1800",
-    "found.yr": 1600
+    "found.yr": 1600,
+    "_shock_years": [
+      1740,
+      1741
+    ]
   },
   "Limersheim-France": {
     "name": "Limersheim",
@@ -606047,16 +606095,25 @@
       "1650": 66000,
       "1667": 117000,
       "1690": 105700,
+      "1693": 103000,
+      "1694": 91500,
+      "1695": 92800,
       "1700": 97000,
       "1726": 95000,
       "1745": 108000,
       "1750": 111000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017",
+      "SHK_S52_Dupaquier1988"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1694,
+      1695
+    ]
   },
   "Lyons-la-Forêt-France": {
     "name": "Lyons-la-Forêt",
@@ -748928,16 +748985,31 @@
       "1650": 430000,
       "1675": 540000,
       "1683": 559000,
+      "1692": 535000,
+      "1694": 492000,
+      "1695": 498000,
       "1700": 510000,
       "1714": 509640,
+      "1739": 545000,
+      "1740": 531000,
+      "1741": 524000,
       "1748": 553000,
       "1750": 576000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017",
+      "SHK_S52_Dupaquier1988",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "De_Vries_1984_European_Urbanization_1500_1800",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1694,
+      1695,
+      1740,
+      1741
+    ]
   },
   "Paris-l'Hôpital-France": {
     "name": "Paris-l'Hôpital",
@@ -989388,13 +989460,23 @@
       "1650": 19000,
       "1663": 40000,
       "1700": 40000,
+      "1708": 45000,
+      "1710": 36000,
+      "1711": 28500,
+      "1720": 44000,
       "1750": 70000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S53_Frandsen2010",
+      "SHK_S53_Namouchi2020"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1710,
+      1711
+    ]
   },
   "Stockland-United Kingdom": {
     "name": "Stockland",
@@ -1047583,14 +1047665,22 @@
       "1550": 3000,
       "1600": 4000,
       "1650": 4000,
+      "1692": 5200,
+      "1696": 4100,
+      "1697": 3900,
       "1700": 5000,
       "1750": 6000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S52_AlfaniOGrada2017"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1696,
+      1697
+    ]
   },
   "Turnditch-United Kingdom": {
     "name": "Turnditch",

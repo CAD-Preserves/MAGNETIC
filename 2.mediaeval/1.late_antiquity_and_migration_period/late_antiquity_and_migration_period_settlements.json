@@ -183076,16 +183076,25 @@
       "250": 146665,
       "400": 400000,
       "500": 500000,
+      "535": 540000,
+      "542": 335000,
+      "550": 365000,
       "600": 600000,
       "622": 400000,
       "700": 400000,
       "800": 400000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S23_Sigl2015",
+      "SHK_S23_Buntgen2016"
     ],
     "provenance_source": "Modelski_Ancient_Urban_Population",
-    "found.yr": 400
+    "found.yr": 400,
+    "_shock_years": [
+      542,
+      550
+    ]
   },
   "Istebna-Poland": {
     "name": "Istebna",
@@ -394460,13 +394469,22 @@
     "region": "francia_merovingian",
     "population": {
       "400": 43515,
-      "500": 41441
+      "500": 41441,
+      "535": 39500,
+      "542": 30400,
+      "550": 31800
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S23_Sigl2015",
+      "SHK_S23_Buntgen2016"
     ],
     "provenance_source": "Euratlas_Historical_Cities_400CE",
-    "found.yr": 400
+    "found.yr": 400,
+    "_shock_years": [
+      542,
+      550
+    ]
   },
   "Treviglio-Italy": {
     "name": "Treviglio",
@@ -394875,16 +394893,25 @@
       "361": 60000,
       "400": 50134,
       "500": 31630,
+      "535": 39500,
+      "542": 30400,
+      "550": 31800,
       "600": 19955,
       "700": 12590,
       "750": 10000,
       "800": 15000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S23_Sigl2015",
+      "SHK_S23_Buntgen2016"
     ],
     "provenance_source": "Modelski_Ancient_Urban_Population",
-    "found.yr": 300
+    "found.yr": 300,
+    "_shock_years": [
+      542,
+      550
+    ]
   },
   "Triesen-Liechtenstein": {
     "name": "Triesen",

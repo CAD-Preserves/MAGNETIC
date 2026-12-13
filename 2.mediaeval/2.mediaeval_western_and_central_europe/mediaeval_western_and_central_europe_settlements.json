@@ -195046,14 +195046,23 @@
       "1250": 36000,
       "1292": 50000,
       "1300": 50000,
+      "1314": 49500,
+      "1316": 46800,
+      "1321": 45400,
       "1340": 35000,
       "1347": 37272
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Lucas1930"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1250
+    "found.yr": 1250,
+    "_shock_years": [
+      1316,
+      1321
+    ]
   },
   "Brugherio-Italy": {
     "name": "Brugherio",
@@ -439168,14 +439177,23 @@
       "1000": 7000,
       "1100": 10000,
       "1200": 15000,
+      "1256": 42500,
+      "1258": 39600,
+      "1259": 40400,
       "1300": 65000,
       "1347": 60092
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S34_Campbell2017",
+      "SHK_S34_Lavigne2013"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 800
+    "found.yr": 800,
+    "_shock_years": [
+      1258,
+      1259
+    ]
   },
   "Firenzuola-Italy": {
     "name": "Firenzuola",
@@ -444557,14 +444575,23 @@
       "1100": 6000,
       "1198": 15000,
       "1200": 15000,
+      "1256": 42500,
+      "1258": 39600,
+      "1259": 40400,
       "1300": 60000,
       "1347": 55000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S34_Campbell2017",
+      "SHK_S34_Lavigne2013"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1198
+    "found.yr": 1198,
+    "_shock_years": [
+      1258,
+      1259
+    ]
   },
   "Florennes-Belgium": {
     "name": "Florennes",
@@ -483553,13 +483580,22 @@
       "1200": 25000,
       "1300": 64000,
       "1309": 42000,
+      "1314": 61000,
+      "1317": 55200,
+      "1321": 52800,
       "1347": 64000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Lucas1930"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 800
+    "found.yr": 800,
+    "_shock_years": [
+      1317,
+      1321
+    ]
   },
   "Gentbrugge-Belgium": {
     "name": "Gentbrugge",
@@ -603333,13 +603369,22 @@
       "1100": 2000,
       "1200": 4000,
       "1300": 11000,
+      "1314": 11000,
+      "1316": 9900,
+      "1321": 9750,
       "1347": 10518
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Lucas1930"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1000
+    "found.yr": 1000,
+    "_shock_years": [
+      1316,
+      1321
+    ]
   },
   "Iesi-Italy": {
     "name": "Iesi",
@@ -749444,14 +749489,30 @@
       "1100": 15000,
       "1199": 40000,
       "1200": 40000,
+      "1256": 56200,
+      "1258": 51800,
+      "1259": 52400,
       "1300": 70000,
+      "1314": 71000,
+      "1316": 65500,
+      "1321": 64200,
       "1347": 56874
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S34_Campbell2017",
+      "SHK_S34_Lavigne2013",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Slavin2012"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 800
+    "found.yr": 800,
+    "_shock_years": [
+      1258,
+      1259,
+      1316,
+      1321
+    ]
   },
   "Londonthorpe-United Kingdom": {
     "name": "Londonthorpe",
@@ -758795,13 +758856,22 @@
       "1200": 144,
       "1227": 6000,
       "1300": 22000,
+      "1314": 22600,
+      "1317": 20400,
+      "1321": 20800,
       "1347": 33123
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Lucas1930"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1227
+    "found.yr": 1227,
+    "_shock_years": [
+      1317,
+      1321
+    ]
   },
   "Lubenham-United Kingdom": {
     "name": "Lubenham",
@@ -958639,16 +958709,32 @@
       "1150": 50000,
       "1200": 110000,
       "1250": 160000,
+      "1256": 168000,
+      "1258": 157500,
+      "1259": 160500,
       "1292": 216000,
       "1300": 228000,
+      "1314": 236000,
+      "1316": 218000,
+      "1321": 221000,
       "1328": 274000,
       "1347": 222228
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S34_Campbell2017",
+      "SHK_S34_Lavigne2013",
+      "SHK_S35_Jordan1996",
+      "SHK_S35_Lucas1930"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 800
+    "found.yr": 800,
+    "_shock_years": [
+      1258,
+      1259,
+      1316,
+      1321
+    ]
   },
   "Paris-l'Hôpital-France": {
     "name": "Paris-l'Hôpital",

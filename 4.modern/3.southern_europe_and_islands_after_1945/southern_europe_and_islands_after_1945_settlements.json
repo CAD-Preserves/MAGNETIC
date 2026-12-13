@@ -11736,9 +11736,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 501,
-      "1960": 545,
-      "1970": 551,
       "1980": 504,
       "1981": 499,
       "1990": 524,
@@ -20376,9 +20373,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3667,
-      "1960": 4005,
-      "1970": 3505,
       "1980": 2632,
       "1981": 2558,
       "1990": 2484,
@@ -36760,9 +36754,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3768,
-      "1960": 4113,
-      "1970": 6043,
       "1980": 6309,
       "1981": 6336,
       "1990": 6814,
@@ -42105,9 +42096,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 24667,
-      "1960": 27251,
-      "1970": 29548,
       "1980": 35302,
       "1981": 35936,
       "1990": 35878,
@@ -48162,12 +48150,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 497,
       "1954": 494,
-      "1960": 471,
       "1962": 464,
       "1968": 502,
-      "1970": 510,
       "1975": 532,
       "1980": 636,
       "1982": 683,
@@ -48727,12 +48712,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2289,
       "1954": 2192,
-      "1960": 2494,
       "1962": 2604,
       "1968": 2760,
-      "1970": 2812,
       "1975": 2945,
       "1980": 2905,
       "1982": 2889,
@@ -55318,9 +55300,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2486,
-      "1960": 2710,
-      "1970": 2934,
       "1980": 3083,
       "1990": 3182,
       "1991": 3232,
@@ -56496,10 +56475,9 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 510805,
-      "1960": 556777,
+      "1951": 565084,
+      "1961": 627564,
       "1970": 602749,
-      "1975": 3300000,
       "1980": 633398,
       "1990": 653830,
       "2000": 664046,
@@ -56516,10 +56494,15 @@
       "2021": 664046
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Eurostat_GISCO_LAU_2021_Greece",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Athens (Dimos Athinaion) city-proper boundaries, strictly distinct from Piraeus (protected_distinct_neighbours in metropolitan_subdivisions.json5). Fixes 1.77M–2.08M Greater Athens jump in 3.6/4.1 vs 510k in 4.3.",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Athíkia-Greece": {
     "name": "Athíkia",
@@ -60010,9 +59993,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 12124,
-      "1960": 13230,
-      "1970": 13099,
       "1980": 15904,
       "1981": 16216,
       "1990": 15060,
@@ -60557,12 +60537,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 326,
       "1954": 322,
-      "1960": 343,
       "1962": 350,
       "1968": 367,
-      "1970": 371,
       "1975": 381,
       "1980": 377,
       "1982": 375,
@@ -64594,12 +64571,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1773,
       "1954": 1753,
-      "1960": 1932,
       "1962": 1995,
       "1968": 2057,
-      "1970": 2031,
       "1975": 1969,
       "1980": 2065,
       "1982": 2104,
@@ -67218,9 +67192,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 9381,
-      "1960": 10227,
-      "1970": 13427,
       "1980": 15013,
       "1981": 15182,
       "1990": 15761,
@@ -68912,9 +68883,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 262702,
+      "1947": 252500,
       "1951": 268183,
-      "1960": 307334,
       "1961": 312023,
       "1970": 352468,
       "1971": 357274,
@@ -68956,10 +68926,17 @@
       "2024": 316226
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Bariano-Italy": {
     "name": "Bariano",
@@ -80017,9 +79994,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1664,
-      "1960": 1812,
-      "1970": 2877,
       "1980": 4001,
       "1981": 4135,
       "1990": 4105,
@@ -83634,9 +83608,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2733,
-      "1960": 2748,
-      "1970": 2976,
       "1980": 3135,
       "1981": 3151,
       "1990": 3370,
@@ -88518,9 +88489,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 335271,
+      "1945": 500000,
+      "1947": 325800,
       "1951": 340526,
-      "1960": 433138,
       "1961": 444872,
       "1970": 485759,
       "1971": 490528,
@@ -88563,10 +88534,19 @@
       "2024": 390098
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_ISTAT_WWII_SFOL",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_ISTAT_WWII_SFOL"
+    ]
   },
   "Bolognano-Italy": {
     "name": "Bolognano",
@@ -98808,9 +98788,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 798,
-      "1960": 870,
-      "1970": 774,
       "1980": 666,
       "1981": 656,
       "1990": 758,
@@ -107646,8 +107623,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 115295,
-      "1960": 125671,
+      "1947": 134000,
+      "1951": 141575,
+      "1961": 181339,
       "1970": 136048,
       "1980": 142965,
       "1990": 147577,
@@ -107687,10 +107665,19 @@
       "2024": 215920
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "ISTAT_Italy_Comuni_Census_2021",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Cagnano Amiterno-Italy": {
     "name": "Cagnano Amiterno",
@@ -109636,9 +109623,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2320,
-      "1960": 2524,
-      "1970": 2880,
       "1980": 2818,
       "1981": 2812,
       "1990": 3120,
@@ -118655,9 +118639,6 @@
     "region_id": "mod_canaries",
     "region": "mod_canaries",
     "population": {
-      "1950": 4405,
-      "1960": 4795,
-      "1970": 5831,
       "1980": 7159,
       "1981": 7307,
       "1990": 10261,
@@ -120256,9 +120237,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 22652,
-      "1960": 24522,
-      "1970": 26547,
       "1980": 28739,
       "1990": 31111,
       "2000": 33680,
@@ -134907,9 +134885,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3972,
-      "1960": 4329,
-      "1970": 3409,
       "1980": 3053,
       "1981": 3019,
       "1990": 3007,
@@ -137139,8 +137114,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 25891,
-      "1960": 28221,
+      "1951": 19256,
+      "1961": 22187,
       "1970": 30551,
       "1980": 32105,
       "1990": 33140,
@@ -137150,10 +137125,17 @@
       "2021": 33658
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI"
     ],
     "provenance_source": "ISTAT_Italy_Comuni_Census_2021",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Cassola-Italy": {
     "name": "Cassola",
@@ -147940,9 +147922,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 8090,
-      "1960": 12382,
-      "1970": 13393,
       "1980": 19443,
       "1981": 20181,
       "1990": 21110,
@@ -149320,9 +149299,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 295631,
+      "1947": 277200,
       "1951": 299629,
-      "1960": 356921,
       "1961": 363928,
       "1970": 396280,
       "1971": 400048,
@@ -149364,10 +149342,19 @@
       "2024": 441994
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Catanzaro-Italy": {
     "name": "Catanzaro",
@@ -152601,9 +152588,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 7709,
-      "1960": 8411,
-      "1970": 7968,
       "1980": 7840,
       "1981": 7827,
       "1990": 7487,
@@ -157980,9 +157964,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 5216,
-      "1960": 5330,
-      "1970": 5773,
       "1980": 6346,
       "1981": 6406,
       "1990": 6888,
@@ -162470,9 +162451,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 434,
-      "1960": 473,
-      "1970": 512,
       "1980": 319,
       "1981": 304,
       "1990": 305,
@@ -177633,8 +177611,8 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 24688,
-      "1960": 26910,
+      "1951": 32662,
+      "1961": 34076,
       "1970": 29132,
       "1980": 30614,
       "1990": 31601,
@@ -177644,10 +177622,15 @@
       "2021": 32095
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Eurostat_GISCO_LAU_2021_Greece",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Corfu / Kerkyra (ELSTAT censuses 1907–1961; captures 1943–44 German bombing & deportation of Corfu Jews). Appears in both 4.3 and 4.4.",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Corgo-Spain": {
     "name": "Corgo",
@@ -183290,9 +183273,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3301,
-      "1960": 3737,
-      "1970": 4037,
       "1980": 4899,
       "1981": 4995,
       "1990": 5275,
@@ -185298,9 +185278,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 812,
-      "1960": 885,
-      "1970": 959,
       "1980": 1007,
       "1981": 1056,
       "1990": 1050,
@@ -191991,9 +191968,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3772,
-      "1960": 4112,
-      "1970": 4451,
       "1980": 4678,
       "1990": 4829,
       "1991": 4904,
@@ -203395,9 +203369,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 19213,
-      "1960": 20942,
-      "1970": 22671,
       "1980": 23824,
       "1990": 24593,
       "1991": 24977,
@@ -208662,12 +208633,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 304,
       "1954": 296,
-      "1960": 309,
       "1962": 314,
       "1968": 313,
-      "1970": 335,
       "1975": 398,
       "1980": 445,
       "1982": 465,
@@ -219160,9 +219128,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 370903,
+      "1947": 373500,
       "1951": 374625,
-      "1960": 429892,
       "1961": 436516,
       "1970": 455628,
       "1971": 457803,
@@ -219204,10 +219171,17 @@
       "2024": 362613
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Firenzuola-Italy": {
     "name": "Firenzuola",
@@ -220297,8 +220271,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 384000,
-      "1960": 476888,
+      "1947": 373500,
+      "1951": 374625,
+      "1961": 436516,
       "1970": 592245,
       "1975": 660000,
       "1980": 711652,
@@ -220308,10 +220283,17 @@
       "2020": 792000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Flores de Ávila-Spain": {
     "name": "Flores de Ávila",
@@ -220848,8 +220830,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 113105,
-      "1960": 123284,
+      "1951": 97504,
+      "1961": 118608,
       "1970": 133463,
       "1980": 140250,
       "1990": 144774,
@@ -220888,10 +220870,19 @@
       "2024": 145652
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "ISTAT_Italy_Comuni_Census_2021",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Foglianise-Italy": {
     "name": "Foglianise",
@@ -226170,12 +226161,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 587,
       "1954": 578,
-      "1960": 641,
       "1962": 663,
       "1968": 687,
-      "1970": 674,
       "1975": 642,
       "1980": 662,
       "1982": 670,
@@ -243113,8 +243101,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 420360,
-      "1960": 458193,
+      "1947": 649400,
+      "1951": 688447,
+      "1961": 784194,
       "1970": 496025,
       "1980": 521247,
       "1990": 538061,
@@ -243123,10 +243112,19 @@
       "2020": 580097
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "GeoNames_Municipal_Gazetteer_Supplement",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Genola-Italy": {
     "name": "Genola",
@@ -243196,9 +243194,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 684716,
+      "1947": 649400,
       "1951": 688447,
-      "1960": 774049,
       "1961": 784194,
       "1970": 813544,
       "1971": 816872,
@@ -243241,10 +243238,19 @@
       "2024": 562422
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Genovés-Spain": {
     "name": "Genovés",
@@ -244738,9 +244744,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2045,
-      "1960": 2225,
-      "1970": 2633,
       "1980": 2427,
       "1981": 2407,
       "1990": 2354,
@@ -247987,9 +247990,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 4702,
-      "1960": 5117,
-      "1970": 5702,
       "1980": 7585,
       "1981": 7804,
       "1990": 9422,
@@ -267728,9 +267728,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1846,
-      "1960": 2016,
-      "1970": 2688,
       "1980": 3351,
       "1981": 3426,
       "1990": 3825,
@@ -269891,43 +269888,6 @@
     "provenance_source": "Eurostat_GISCO_LAU_2021_Austria",
     "found.yr": 1850
   },
-  "Innsbruck-Austria": {
-    "name": "Innsbruck",
-    "other_names": [],
-    "coords": [
-      47.28434,
-      11.37547
-    ],
-    "country": "Austria",
-    "key": "Innsbruck-Austria",
-    "region_id": "mod_italy",
-    "region": "mod_italy",
-    "population": {
-      "1950": 100815,
-      "1960": 109888,
-      "1970": 118961,
-      "1980": 125010,
-      "1990": 129043,
-      "2000": 131059,
-      "2001": 113392,
-      "2004": 114561,
-      "2005": 114438,
-      "2006": 115643,
-      "2007": 116370,
-      "2008": 117150,
-      "2009": 118035,
-      "2010": 131059,
-      "2013": 122458,
-      "2014": 124579,
-      "2020": 131059,
-      "2021": 131059
-    },
-    "sources": [
-      "MAGNETIC"
-    ],
-    "provenance_source": "Eurostat_GISCO_LAU_2021_Austria",
-    "found.yr": 1850
-  },
   "Insalde e Porreiras-Portugal": {
     "name": "Insalde e Porreiras",
     "other_names": [],
@@ -271048,8 +271008,8 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 111094,
-      "1960": 121092,
+      "1951": 51144,
+      "1961": 63458,
       "1970": 131091,
       "1980": 137756,
       "1990": 142200,
@@ -271069,10 +271029,15 @@
       "2021": 144422
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Eurostat_GISCO_LAU_2021_Greece",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Heraklion, Crete (35.34N, 25.14E; excludes Neo Irakleio Attica suburb at 38.05N). Captures 1922–28 Asia Minor refugee growth & ELSTAT censuses 1920–1961.",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Is-Siġġiewi-Malta": {
     "name": "Is-Siġġiewi",
@@ -272456,38 +272421,6 @@
     "provenance_source": "INSEE_Recensement_1876_2023",
     "found.yr": 1850
   },
-  "Istanbul-Turkey-in-Europe": {
-    "name": "Istanbul",
-    "other_names": [
-      "Bizanc",
-      "Bizánc",
-      "Byuzandion"
-    ],
-    "coords": [
-      41.01384,
-      28.94966
-    ],
-    "country": "Turkey-in-Europe",
-    "key": "Istanbul-Turkey-in-Europe",
-    "region_id": "mod_turkey_europe",
-    "region": "mod_turkey_europe",
-    "population": {
-      "1950": 11377972,
-      "1960": 12401990,
-      "1970": 13426008,
-      "1975": 3200000,
-      "1980": 14108686,
-      "1990": 14563805,
-      "2000": 14905144,
-      "2010": 15360263,
-      "2020": 15701602
-    },
-    "sources": [
-      "MAGNETIC"
-    ],
-    "provenance_source": "National_Statistical_Census_Turkey-in-Europe",
-    "found.yr": 1850
-  },
   "Istiaía-Greece": {
     "name": "Istiaía",
     "other_names": [
@@ -273163,9 +273096,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 3749,
-      "1960": 4087,
-      "1970": 4424,
       "1980": 4649,
       "1990": 4799,
       "1991": 4874,
@@ -273948,9 +273878,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 9035,
-      "1960": 9856,
-      "1970": 11134,
       "1980": 13507,
       "1981": 13771,
       "1990": 14359,
@@ -283172,8 +283099,8 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 26000,
-      "1960": 27433,
+      "1951": 32662,
+      "1961": 34076,
       "1970": 28945,
       "1980": 30541,
       "1990": 32224,
@@ -283182,10 +283109,15 @@
       "2020": 35817
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Corfu / Kerkyra (ELSTAT censuses 1907–1961; captures 1943–44 German bombing & deportation of Corfu Jews). Appears in both 4.3 and 4.4.",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Kertezis-Greece": {
     "name": "Kertezis",
@@ -285738,9 +285670,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 746,
-      "1960": 616,
-      "1970": 667,
       "1980": 701,
       "1990": 723,
       "2000": 740,
@@ -295641,9 +295570,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1505,
-      "1960": 1640,
-      "1970": 1244,
       "1980": 802,
       "1981": 768,
       "1990": 692,
@@ -298075,12 +298001,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 500,
       "1954": 511,
-      "1960": 544,
       "1962": 555,
       "1968": 631,
-      "1970": 639,
       "1975": 661,
       "1980": 853,
       "1982": 945,
@@ -306702,9 +306625,6 @@
     "region_id": "mod_portugal_main",
     "region": "mod_portugal_main",
     "population": {
-      "1950": 1373547,
-      "1960": 1497166,
-      "1970": 1620785,
       "1975": 1600000,
       "1980": 1703198,
       "1990": 1758140,
@@ -328145,9 +328065,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 4411,
-      "1960": 4799,
-      "1970": 7451,
       "1980": 9637,
       "1981": 9888,
       "1990": 12625,
@@ -345500,9 +345417,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 218723,
+      "1947": 215200,
       "1951": 220766,
-      "1960": 251097,
       "1961": 254715,
       "1970": 251059,
       "1971": 250656,
@@ -345535,10 +345451,19 @@
       "2024": 217959
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Messíni-Greece": {
     "name": "Messíni",
@@ -348387,13 +348312,11 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 1263012,
+      "1947": 1267600,
       "1951": 1274245,
-      "1960": 1548613,
       "1961": 1582534,
       "1970": 1716439,
       "1971": 1732000,
-      "1975": 3800000,
       "1980": 1867548,
       "1990": 1927791,
       "2000": 1972974,
@@ -348416,10 +348339,20 @@
       "2024": 3564724
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_ISTAT_WWII_SFOL",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Milano-Spain": {
     "name": "Milano",
@@ -378577,9 +378510,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 276222,
-      "1960": 301048,
-      "1970": 374452,
       "1980": 489906,
       "1981": 503251,
       "1990": 531453,
@@ -379701,13 +379631,11 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 1000163,
+      "1947": 977900,
       "1951": 1010550,
-      "1960": 1164343,
       "1961": 1182815,
       "1970": 1222144,
       "1971": 1226594,
-      "1975": 1900000,
       "1980": 1322588,
       "1990": 1365252,
       "2000": 1397251,
@@ -379730,10 +379658,19 @@
       "2024": 2983149
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Narbolia-Italy": {
     "name": "Narbolia",
@@ -381664,9 +381601,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 6378,
-      "1960": 6963,
-      "1970": 6125,
       "1980": 5218,
       "1981": 5135,
       "1990": 4922,
@@ -381920,9 +381854,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1836,
-      "1960": 1862,
-      "1970": 2015,
       "1980": 2019,
       "1981": 2019,
       "1990": 1984,
@@ -399804,12 +399735,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1266,
       "1954": 1278,
-      "1960": 1382,
       "1962": 1419,
       "1968": 1523,
-      "1970": 1663,
       "1975": 2073,
       "1980": 2506,
       "1982": 2704,
@@ -399937,9 +399865,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2919,
-      "1960": 3185,
-      "1970": 4733,
       "1980": 6000,
       "1981": 6144,
       "1990": 6508,
@@ -407725,9 +407650,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 376,
-      "1960": 409,
-      "1970": 574,
       "1980": 414,
       "1981": 401,
       "1990": 432,
@@ -411049,9 +410971,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1168,
-      "1960": 1276,
-      "1970": 1272,
       "1980": 1290,
       "1981": 1292,
       "1990": 1515,
@@ -411644,9 +411563,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 484992,
+      "1947": 457800,
       "1951": 490692,
-      "1960": 577445,
       "1961": 587985,
       "1970": 637109,
       "1971": 642814,
@@ -411689,10 +411607,19 @@
       "2024": 630427
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Palese-Italy": {
     "name": "Palese",
@@ -431317,9 +431244,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 4087,
-      "1960": 4455,
-      "1970": 4823,
       "1980": 5068,
       "1990": 5231,
       "2000": 5354,
@@ -437485,8 +437409,8 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 125914,
-      "1960": 137246,
+      "1951": 186014,
+      "1961": 183957,
       "1970": 148578,
       "1980": 156133,
       "1990": 161170,
@@ -437496,10 +437420,15 @@
       "2021": 163688
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Eurostat_GISCO_LAU_2021_Greece",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Piraeus (Dimos Peiraia) city-proper boundaries (ELSTAT censuses 1907–1961; captures 1922–28 Asia Minor refugee surge & 1933–34 suburban detachment + WWII port bombings/famine).",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Piraino-Italy": {
     "name": "Piraino",
@@ -438972,9 +438901,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1768,
-      "1960": 1924,
-      "1970": 2004,
       "1980": 1863,
       "1981": 1849,
       "1990": 1808,
@@ -451934,9 +451860,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 14703,
-      "1960": 16020,
-      "1970": 13317,
       "1980": 13585,
       "1981": 13612,
       "1990": 15251,
@@ -453062,12 +452985,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 5290,
       "1954": 5393,
-      "1960": 5604,
       "1962": 5676,
       "1968": 5937,
-      "1970": 6079,
       "1975": 6448,
       "1980": 6197,
       "1982": 6100,
@@ -464793,9 +464713,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1092,
-      "1960": 1188,
-      "1970": 1127,
       "1980": 1122,
       "1981": 1122,
       "1990": 1083,
@@ -472192,9 +472109,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 9450,
-      "1960": 10044,
-      "1970": 10863,
       "1980": 12943,
       "1981": 13172,
       "1990": 12884,
@@ -474519,12 +474433,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 818,
       "1954": 831,
-      "1960": 967,
       "1962": 1017,
       "1968": 1057,
-      "1970": 1049,
       "1975": 1028,
       "1980": 1038,
       "1982": 1042,
@@ -478742,9 +478653,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2140,
-      "1960": 2334,
-      "1970": 1829,
       "1980": 1645,
       "1981": 1628,
       "1990": 1550,
@@ -485258,9 +485166,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 1612883,
+      "1947": 1574000,
       "1951": 1651754,
-      "1960": 2127481,
       "1961": 2188160,
       "1970": 2715991,
       "1971": 2781993,
@@ -485303,10 +485210,18 @@
       "2024": 2751747
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_ISTAT_WWII_SFOL",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Romagnano Sesia-Italy": {
     "name": "Romagnano Sesia",
@@ -493712,9 +493627,6 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 3977,
-      "1960": 4335,
-      "1970": 4693,
       "1980": 4931,
       "1990": 5090,
       "2000": 5210,
@@ -495617,9 +495529,6 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 7130,
-      "1960": 7772,
-      "1970": 8414,
       "1980": 8842,
       "1990": 9127,
       "2000": 9341,
@@ -496295,9 +496204,6 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 13597,
-      "1960": 14821,
-      "1970": 16045,
       "1980": 16860,
       "1990": 17404,
       "2000": 17812,
@@ -497975,12 +497881,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 422,
       "1954": 435,
-      "1960": 460,
       "1962": 469,
       "1968": 503,
-      "1970": 657,
       "1975": 1280,
       "1980": 1951,
       "1982": 2310,
@@ -499149,8 +499052,8 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 295000,
-      "1960": 359330,
+      "1951": 217040,
+      "1961": 250920,
       "1970": 437687,
       "1980": 533132,
       "1990": 649390,
@@ -499159,10 +499062,15 @@
       "2020": 833267
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Thessaloniki city-proper boundaries; captures 1917 Great Fire (~70k homeless), 1923 Asia Minor refugee inflow, and 1943 Nazi Holocaust deportations of ~48,900 Sephardic Jews (273k/236k -> 217,040 in 1951).",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Salorino-Spain": {
     "name": "Salorino",
@@ -528198,9 +528106,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 4573,
-      "1960": 4995,
-      "1970": 5576,
       "1980": 5828,
       "1981": 5854,
       "1990": 5969,
@@ -528776,9 +528681,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1899,
-      "1960": 2072,
-      "1970": 2421,
       "1980": 2735,
       "1981": 2769,
       "1990": 3038,
@@ -535280,12 +535182,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 371,
       "1954": 342,
-      "1960": 405,
       "1962": 429,
       "1968": 214,
-      "1970": 217,
       "1975": 224,
       "1980": 228,
       "1982": 229,
@@ -549247,9 +549146,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 7117,
-      "1960": 7768,
-      "1970": 10090,
       "1980": 15470,
       "1981": 16145,
       "1990": 16487,
@@ -555521,9 +555417,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2578,
-      "1960": 2811,
-      "1970": 3043,
       "1980": 3197,
       "1990": 3300,
       "1991": 3352,
@@ -574829,9 +574722,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 6563,
-      "1960": 6634,
-      "1970": 7182,
       "1980": 7060,
       "1981": 7048,
       "1990": 6953,
@@ -575199,9 +575089,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 12168,
-      "1960": 12890,
-      "1970": 13962,
       "1980": 15441,
       "1981": 15597,
       "1990": 16015,
@@ -575838,9 +575725,6 @@
     "region_id": "mod_canaries",
     "region": "mod_canaries",
     "population": {
-      "1950": 3870,
-      "1960": 4217,
-      "1970": 5312,
       "1980": 6385,
       "1981": 6504,
       "1990": 7818,
@@ -579484,10 +579368,9 @@
     "region_id": "mod_greece",
     "region": "mod_greece",
     "population": {
-      "1950": 242458,
-      "1960": 264280,
+      "1951": 217040,
+      "1961": 250920,
       "1970": 286101,
-      "1975": 600000,
       "1980": 300648,
       "1990": 310347,
       "1991": 383967,
@@ -579506,10 +579389,15 @@
       "2021": 315196
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W3_GREECE_ELSTAT"
     ],
     "provenance_source": "Eurostat_GISCO_LAU_2021_Greece",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "Municipality of Thessaloniki city-proper boundaries; captures 1917 Great Fire (~70k homeless), 1923 Asia Minor refugee inflow, and 1943 Nazi Holocaust deportations of ~48,900 Sephardic Jews (273k/236k -> 217,040 in 1951).",
+    "_granular_sources": [
+      "W3_GREECE_ELSTAT"
+    ]
   },
   "Thiene-Italy": {
     "name": "Thiene",
@@ -579551,9 +579439,6 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 6209,
-      "1960": 6767,
-      "1970": 7326,
       "1980": 7699,
       "1990": 7947,
       "2000": 8133,
@@ -582460,9 +582345,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 14971,
-      "1960": 16281,
-      "1970": 18766,
       "1980": 18882,
       "1981": 18894,
       "1990": 18164,
@@ -583927,9 +583809,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 712905,
+      "1947": 713000,
       "1951": 719300,
-      "1960": 990047,
       "1961": 1025822,
       "1970": 1152909,
       "1971": 1167968,
@@ -583971,10 +583852,20 @@
       "2024": 851199
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_ISTAT_WWII_SFOL",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Toritto-Italy": {
     "name": "Toritto",
@@ -588190,9 +588081,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1172,
-      "1960": 1276,
-      "1970": 925,
       "1980": 730,
       "1981": 713,
       "1990": 649,
@@ -591135,12 +591023,9 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1356,
       "1954": 1357,
-      "1960": 1480,
       "1962": 1524,
       "1968": 2117,
-      "1970": 2309,
       "1975": 2868,
       "1980": 3398,
       "1982": 3637,
@@ -591906,9 +591791,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 774,
-      "1960": 843,
-      "1970": 607,
       "1980": 436,
       "1981": 422,
       "1990": 352,
@@ -595520,9 +595402,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 155479,
-      "1960": 169472,
-      "1970": 183465,
+      "1947": 262500,
+      "1951": 272522,
+      "1961": 273507,
       "1980": 192794,
       "1990": 199013,
       "1991": 231100,
@@ -595561,10 +595443,18 @@
       "2024": 198843
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "W1_IT_TRIESTE_HIST",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "ISTAT_Italy_Comuni_Census_2021",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "populstat",
+      "W1_IT_TRIESTE_HIST"
+    ]
   },
   "Trigaches-Portugal": {
     "name": "Trigaches",
@@ -598352,8 +598242,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 765000,
-      "1960": 1077224,
+      "1947": 713000,
+      "1951": 719300,
+      "1961": 1025822,
       "1970": 1516877,
       "1975": 1800000,
       "1980": 1940870,
@@ -598363,10 +598254,20 @@
       "2020": 2160000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "W1_ISTAT_WWII_SFOL",
+      "W1_IT_BOMBARDAMENTI",
+      "populstat"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat",
+      "W1_IT_BOMBARDAMENTI"
+    ]
   },
   "Turiz-Portugal": {
     "name": "Turiz",
@@ -621874,9 +621775,8 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 313059,
+      "1947": 303300,
       "1951": 316891,
-      "1960": 344174,
       "1961": 347347,
       "1970": 361459,
       "1971": 363062,
@@ -621918,10 +621818,17 @@
       "2024": 250290
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "DEMOPAST_ISTAT_Citta_1861_1971",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Venialbo-Spain": {
     "name": "Venialbo",
@@ -621995,9 +621902,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 354000,
-      "1960": 385860,
-      "1970": 417720,
+      "1947": 303300,
+      "1951": 316891,
+      "1961": 347347,
       "1980": 438960,
       "1990": 453120,
       "2000": 463740,
@@ -622005,10 +621912,17 @@
       "2020": 51298
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1850
+    "found.yr": 1850,
+    "definition": "municipal",
+    "_granular_sources": [
+      "DEMOPAST_ISTAT_Citta_1861_1971",
+      "populstat"
+    ]
   },
   "Venosa-Italy": {
     "name": "Venosa",
@@ -626196,9 +626110,6 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 85769,
-      "1960": 93488,
-      "1970": 101208,
       "1980": 106354,
       "1990": 109785,
       "2000": 111500,
@@ -631923,9 +631834,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 672,
-      "1960": 733,
-      "1970": 781,
       "1980": 713,
       "1981": 706,
       "1990": 656,
@@ -642168,9 +642076,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 1537,
-      "1960": 1711,
-      "1970": 1855,
       "1980": 1737,
       "1981": 1726,
       "1990": 1560,
@@ -643505,12 +643410,9 @@
     "region_id": "mod_italy",
     "region": "mod_italy",
     "population": {
-      "1950": 795,
       "1954": 770,
-      "1960": 865,
       "1962": 899,
       "1968": 960,
-      "1970": 978,
       "1975": 1023,
       "1980": 1089,
       "1982": 1117,
@@ -657880,9 +657782,6 @@
     "region_id": "mod_spain_main",
     "region": "mod_spain_main",
     "population": {
-      "1950": 2693,
-      "1960": 2935,
-      "1970": 3178,
       "1980": 3339,
       "1990": 3447,
       "1991": 3501,

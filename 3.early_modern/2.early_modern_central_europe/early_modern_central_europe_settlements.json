@@ -29014,18 +29014,26 @@
       "1550": 37789,
       "1600": 42000,
       "1620": 45000,
-      "1632": 90000,
-      "1635": 40909,
+      "1632": 48000,
+      "1635": 19500,
+      "1645": 17500,
       "1650": 18267,
       "1700": 26000,
       "1703": 26300,
       "1750": 28000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S48_Wilson2009",
+      "SHK_S48_Outram2002",
+      "SHK_S48_Roeck1989"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1635,
+      1645
+    ]
   },
   "Augsburg-Germany": {
     "name": "Augsburg",
@@ -180167,13 +180175,21 @@
       "1699": 21298,
       "1700": 22000,
       "1727": 46472,
+      "1739": 53800,
+      "1740": 51400,
+      "1741": 50600,
       "1750": 60000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1740,
+      1741
+    ]
   },
   "Drestedt-Germany": {
     "name": "Drestedt",
@@ -226939,15 +226955,24 @@
       "1500": 62533,
       "1550": 68112,
       "1600": 72398,
+      "1618": 73400,
+      "1636": 58500,
+      "1644": 64200,
       "1650": 75099,
       "1700": 76021,
       "1750": 75099
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S48_Outram2002",
+      "SHK_S48_Wilson2009",
+      "SHK_S48_PfisterFertig2010"
     ],
     "provenance_source": "Euratlas_Historical_Cities_1700CE",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1636
+    ]
   },
   "Franking-Austria": {
     "name": "Franking",
@@ -239560,17 +239585,33 @@
       "1550": 37745,
       "1600": 49000,
       "1601": 49000,
+      "1648": 75000,
       "1650": 77000,
+      "1657": 56000,
+      "1660": 54000,
       "1700": 50000,
       "1705": 50400,
+      "1709": 31000,
+      "1710": 25500,
+      "1720": 42000,
       "1745": 47600,
       "1750": 47000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S51_Frost1993",
+      "SHK_S51_Parker2013",
+      "SHK_S53_Frandsen2010",
+      "SHK_S53_Namouchi2020"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1657,
+      1660,
+      1709,
+      1710
+    ]
   },
   "Gdów-Poland": {
     "name": "Gdów",
@@ -392346,15 +392387,25 @@
       "1500": 22000,
       "1550": 25000,
       "1600": 28000,
+      "1648": 29000,
       "1650": 29000,
+      "1652": 21500,
+      "1657": 17200,
+      "1667": 21000,
       "1700": 30000,
       "1750": 20000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S51_Frost1993",
+      "SHK_S51_Parker2013"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1652,
+      1657
+    ]
   },
   "Krakės-Lithuania": {
     "name": "Krakės",
@@ -429418,16 +429469,24 @@
       "1550": 11000,
       "1600": 17000,
       "1617": 15136,
-      "1650": 18000,
+      "1637": 12400,
+      "1643": 11800,
+      "1650": 15500,
       "1700": 20000,
       "1748": 29760,
       "1750": 35000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S48_Outram2002",
+      "SHK_S48_Wilson2009"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1637,
+      1643
+    ]
   },
   "Leisach-Austria": {
     "name": "Leisach",
@@ -465183,6 +465242,7 @@
       "1560": 23000,
       "1600": 40000,
       "1631": 25000,
+      "1632": 4500,
       "1650": 5000,
       "1682": 8000,
       "1700": 10000,
@@ -465190,10 +465250,17 @@
       "1750": 18000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S48_Wilson2009",
+      "SHK_S48_Outram2002"
     ],
     "provenance_source": "De_Vries_1984_European_Urbanization_1500_1800",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1631,
+      1632,
+      1650
+    ]
   },
   "Magdeburger Warte-Germany": {
     "name": "Magdeburger Warte",
@@ -618087,13 +618154,21 @@
       "1650": 44845,
       "1700": 48000,
       "1703": 48427,
+      "1739": 56200,
+      "1740": 53400,
+      "1741": 51800,
       "1750": 58000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S57_Post1985"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1740,
+      1741
+    ]
   },
   "Praid-Romania": {
     "name": "Praid",
@@ -655613,15 +655688,22 @@
       "1550": 12500,
       "1600": 12951,
       "1650": 13417,
-      "1700": 13901,
-      "1710": 14000,
+      "1700": 15000,
+      "1710": 6500,
+      "1720": 14397,
       "1750": 16878
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S53_Frandsen2010",
+      "SHK_S53_Namouchi2020",
+      "SHK_S53_Palli1996"
     ],
     "provenance_source": "Chandler_V2_Historical_Urban_Population",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1710
+    ]
   },
   "Riggisberg-Switzerland": {
     "name": "Riggisberg",
@@ -776448,15 +776530,31 @@
       "1500": 5000,
       "1550": 6000,
       "1600": 8000,
+      "1602": 6350,
+      "1603": 6150,
       "1650": 10000,
-      "1700": 12000,
+      "1693": 11800,
+      "1696": 9900,
+      "1697": 9550,
+      "1700": 11500,
       "1750": 14000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S47_Wheatcroft2017",
+      "SHK_S47_Seppel2004",
+      "SHK_S53_Palli1996",
+      "SHK_S52_AlfaniOGrada2017",
+      "SHK_S52_Seppel2004"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1602,
+      1603,
+      1696,
+      1697
+    ]
   },
   "Talmassons-Italy": {
     "name": "Talmassons",
@@ -778407,17 +778505,26 @@
     "region": "em_poland_baltics",
     "population": {
       "1500": 2000,
-      "1550": 3000,
-      "1600": 5000,
+      "1550": 4100,
+      "1565": 3800,
+      "1572": 2450,
+      "1580": 2700,
+      "1600": 4200,
       "1650": 4000,
       "1700": 4000,
       "1750": 3000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S43_Pavlov2008",
+      "SHK_S53_Palli1996"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1565,
+      1572
+    ]
   },
   "Tarvastu-Estonia": {
     "name": "Tarvastu",
@@ -862717,15 +862824,26 @@
       "1500": 5000,
       "1550": 8000,
       "1600": 12000,
-      "1650": 13000,
+      "1624": 13280,
+      "1648": 15200,
+      "1650": 15500,
+      "1657": 7800,
+      "1667": 12200,
+      "1669": 14400,
       "1700": 15000,
       "1750": 20000
     },
     "sources": [
-      "MAGNETIC"
+      "MAGNETIC",
+      "SHK_S51_Frost1993",
+      "SHK_S51_Parker2013"
     ],
     "provenance_source": "Buringh_European_Urban_700_2000",
-    "found.yr": 1500
+    "found.yr": 1500,
+    "_shock_years": [
+      1656,
+      1657
+    ]
   },
   "Warta Bolesławiecka-Poland": {
     "name": "Warta Bolesławiecka",
